@@ -1,0 +1,73 @@
+{
+  "snapshot_at": "2026-10-23T23:34:45+08:00",
+  "is_live_monitor": false,
+  "remote_workspace": "/public/home/thty36/dcu_validation_20261023",
+  "queue": {
+    "status": "full60_running",
+    "source_sha256": {
+      "scripts/eval_libero_image.py": "fce1624b7fe35b34482d3a8b42c282d797d8ccaeb23d2bb52322fb600663473a",
+      "scripts/software_render_context.py": "9ae548e28ac255f2eeca864a81f41f3482a42c4e9e8221d97a7cdba82f96370d",
+      "scripts/dual_adapter_loading.py": "f52abfffd6a2074f25dd2dce54e8a3b643c61e5e042fbe65ce8a0e63acfb4f4d",
+      "scripts/grasp_phase_feedback.py": "e1217b82fb932279f5e211aed6c1350ec91b71ec996a31008baab17f353d6379",
+      "scripts/vision_position_compat.py": "625ca2d1a0f4196dc6538ffe37725879fb1bfe537eb26ded1fc77b3880a01afb",
+      "scripts/eval_libero_image_positions.py": "74c401636eaaa6bc63f0eba304665d169207283d06218432f0072b47a7eeab5c",
+      "scripts/camera_adapter_policy.py": "387e3788644227edc03b4c2f340dec144dc9d334aa9c90c34fb2a6297fdaa4e3",
+      "scripts/camera_health_policy.py": "29ec892c6f865c4717b88e3df20824a2768036791063c7c0369cdf4d917cff1e",
+      "scripts/grasp_recovery.py": "b9b981c225e85932ce6309057fc030f241e06be2ffac196fd5488b938c95c582",
+      "scripts/gripper_hysteresis.py": "a82157007c8a1838d417e3ab3383839d008150b8b5255bfe2be7e4fad486d059",
+      "scripts/action_sampling_policy.py": "214918fc4f0e74c58151e84e6f610f34807814dc2c900f9901409c81850589ad"
+    },
+    "source_policy": "Source changes while waiting cause a refusal; one DCU VLM job at a time",
+    "argv": [
+      "/root/smolvla/venv/bin/python",
+      "-u",
+      "/public/home/thty36/dcu_validation_20261023/scripts/eval_libero_image_positions.py",
+      "--policy.path",
+      "/public/home/thty36/dcu_validation_20261023/payload/clean",
+      "--fault-adapter-path",
+      "/public/home/thty36/dcu_validation_20261023/payload/fault",
+      "--num-inference-steps",
+      "10",
+      "--n-action-steps",
+      "10",
+      "--fault-num-inference-steps",
+      "1",
+      "--fault-input-mode",
+      "zero",
+      "--empty-grasp-recovery",
+      "--scenario",
+      "all",
+      "--scenario-order",
+      "image",
+      "image2",
+      "clean",
+      "--episodes",
+      "20",
+      "--max-steps",
+      "500",
+      "--seed",
+      "42",
+      "--out",
+      "/public/home/thty36/dcu_validation_20261023/full60_positions_zero_ns1/result.json",
+      "--record-dir",
+      "/public/home/thty36/dcu_validation_20261023/full60_positions_zero_ns1/videos"
+    ],
+    "pilot_counts": {
+      "clean": 2,
+      "image": 0,
+      "image2": 1
+    },
+    "pid": 8880
+  },
+  "result_complete": false,
+  "snapshot_counts": {
+    "image": {
+      "completed": 18,
+      "successes": 11
+    }
+  },
+  "dedicated_validation_kernel_closed": true,
+  "remote_model_is_detached": true,
+  "local_vlm_job": "None at handoff; verify live processes before loading a model",
+  "result_downloaded_at": "2026-10-23T23:34:12+08:00"
+}

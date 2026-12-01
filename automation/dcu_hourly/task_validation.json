@@ -1,0 +1,8 @@
+{
+  "interval": "PT1H",
+  "multiple_instances": "IgnoreNew",
+  "logon_type": "InteractiveToken",
+  "command": "D:\\project\\DCU\\.venv\\Scripts\\pythonw.exe",
+  "arguments": "\"D:\\project\\DCU\\automation\\dcu_hourly\\hourly_runner.py\" --config \"D:\\project\\DCU\\automation\\dcu_hourly\\config.json\"",
+  "stop_on_battery": "false"
+}

@@ -1,0 +1,13 @@
+{
+  "job_id": "old_resume_1900_2100_20261026_131426",
+  "job_dir": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\old_resume_1900_2100_20261026_131426",
+  "source_checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0002\\old_training\\checkpoints\\001900",
+  "initial_step": 1900,
+  "target_step": 2100,
+  "original_script_sha256": "357e8da0e42ec60432916aa290e8fb8d56328c23dcfd61026100e5c50aaf7330",
+  "script_sha256": "803baeb9bbf682cd88336b0cc2663c92154746810481c105e2b32bd1631fd7c2",
+  "training_state": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\old_resume_1900_2100_20261026_131426\\old_training\\state.json",
+  "source_adapter_sha256": "469c72b2568d86b32e0399e97548c376ae3e94671b363f35492613846a54d894",
+  "training_location": "local CUDA",
+  "reason": "User explicitly requested continuing old-model training; independent of server diagnosis."
+}

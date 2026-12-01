@@ -1,0 +1,126 @@
+{
+  "base_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "files": {
+    "clean/adapter_config.json": {
+      "bytes": 1357,
+      "sha256": "9252bf56c71ffa57bf3b609d74595b68c79752c540b7d2f4ac7043613534278a"
+    },
+    "clean/adapter_model.safetensors": {
+      "bytes": 11893824,
+      "sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227"
+    },
+    "clean/config.json": {
+      "bytes": 2075,
+      "sha256": "f05f551629438875a17f99b744f5088288320f07fd8ab490fc6adb2c2b3d9a80"
+    },
+    "clean/load_audit.json": {
+      "bytes": 10672,
+      "sha256": "c3f149476a3e721eebf10e2e993124baeacdfda42ff3130dbd7f3438badc1bbe"
+    },
+    "clean/local_validation.json": {
+      "bytes": 5203,
+      "sha256": "6366c249d057079d428e4ddaefafa22bf28a75a644301cb6364162caa2a10373"
+    },
+    "clean/migration_manifest.json": {
+      "bytes": 2152,
+      "sha256": "2712a68a5070e2b83624b7dfb011c73843085b72980907f2eaad34736ce70147"
+    },
+    "clean/policy_postprocessor.json": {
+      "bytes": 691,
+      "sha256": "68d350fd71551e0760d07142f4c02bed7c80a1d7eae808f9276bc81b4ef76dd4"
+    },
+    "clean/policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+      "bytes": 7668,
+      "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+    },
+    "clean/policy_preprocessor.json": {
+      "bytes": 1947,
+      "sha256": "c175c0f48705b8d7ff9fed42024eebc185fd52a28a9727e19b70a5d0648efe22"
+    },
+    "clean/policy_preprocessor_step_5_normalizer_processor.safetensors": {
+      "bytes": 7668,
+      "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+    },
+    "clean/README.md": {
+      "bytes": 802,
+      "sha256": "27bf787bc9bb417e8a9de3a3e6dd3145ed0f6d60ed690fc12a619d5613b3b1b9"
+    },
+    "clean/source_clean20_result.json": {
+      "bytes": 5014,
+      "sha256": "5c88948b5c486f136dd99b78d49bfc224cadb93a45d68ef339d21795a2a250a3"
+    },
+    "fault/adapter_config.json": {
+      "bytes": 1374,
+      "sha256": "c252c5272196493b1d4d8f94b1e760c14c7a26c75ebd9d70f9c1f33472f8386e"
+    },
+    "fault/adapter_model.safetensors": {
+      "bytes": 56254160,
+      "sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e"
+    },
+    "fault/config.json": {
+      "bytes": 2073,
+      "sha256": "1d79bb0bdd1622d2d8deb1e6f574ebebf86635cfab125735a0429d90741bd861"
+    },
+    "fault/migration_manifest.json": {
+      "bytes": 1819,
+      "sha256": "4efd115af05ee9084aa50a0d41098f96bb65c48ae3b09a18601058b10932dd84"
+    },
+    "fault/policy_postprocessor.json": {
+      "bytes": 691,
+      "sha256": "68d350fd71551e0760d07142f4c02bed7c80a1d7eae808f9276bc81b4ef76dd4"
+    },
+    "fault/policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+      "bytes": 7668,
+      "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+    },
+    "fault/policy_preprocessor.json": {
+      "bytes": 1947,
+      "sha256": "c175c0f48705b8d7ff9fed42024eebc185fd52a28a9727e19b70a5d0648efe22"
+    },
+    "fault/policy_preprocessor_step_5_normalizer_processor.safetensors": {
+      "bytes": 7668,
+      "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+    },
+    "fault/README.md": {
+      "bytes": 802,
+      "sha256": "27bf787bc9bb417e8a9de3a3e6dd3145ed0f6d60ed690fc12a619d5613b3b1b9"
+    },
+    "fixtures/action_statistics.npz": {
+      "bytes": 19690,
+      "sha256": "1466d4200c637c1c0252ca37f00c8b28a1179c4ea5bcfdabe45afb0d74726b3e"
+    },
+    "fixtures/fixed_noise.npy": {
+      "bytes": 1408,
+      "sha256": "57f227c005edec6e01907473aee8910d6d44d4fb570f6666642def83c39f4195"
+    },
+    "fixtures/frame_000.npz": {
+      "bytes": 220511,
+      "sha256": "8d76e788d6b6593e37ed97d27b763480a7f79f08d02939e5017b92eb079c1032"
+    },
+    "fixtures/frame_050.npz": {
+      "bytes": 228380,
+      "sha256": "1730d4ab2fe75b1bbde84101bcd99db1dded85036c0faa83a60117915248b778"
+    },
+    "fixtures/frame_100.npz": {
+      "bytes": 191257,
+      "sha256": "eb3589d47fc1ecf9319dd5695c44f13dd5ec69ec96bcfe52c1aefb8aeee00005"
+    },
+    "fixtures/frame_150.npz": {
+      "bytes": 202194,
+      "sha256": "5b6a62cae53f3bc96edc85fd776623a41bd829a9f181fa55d47523db1f2f251d"
+    },
+    "fixtures/frame_200.npz": {
+      "bytes": 202926,
+      "sha256": "d13f9d28d0f1e1efc82d92cf1c03a9d4fd585af392d65b5a66cad1b93315dde9"
+    },
+    "fixtures/manifest.json": {
+      "bytes": 5577,
+      "sha256": "eabfebcfaa341b1dde4f851d4481cc520843c9ea7586069c9e6c15a8460b0edc"
+    },
+    "wheels/peft-0.21.2-py3-none-any.whl": {
+      "bytes": 835427,
+      "sha256": "106ab6077ff72c54d21577f9af5970e34bac7582cb14209f7b2b511e322a4eae"
+    }
+  },
+  "note": "Original task2 fixtures and existing trained adapters. No extra robot trajectories. This package is not a task-success result."
+}

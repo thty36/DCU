@@ -1,0 +1,99 @@
+{
+  "epoch": 1793077324.067127,
+  "state": {
+    "status": "training",
+    "pid": 3319386,
+    "source": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_repaired/checkpoints/015500",
+    "initial_step": 15500,
+    "target_step": 16000,
+    "source_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+    "started_at": "2026-10-27T05:00:09.018941+00:00",
+    "stages": [
+      {
+        "name": "new_train_15500_16000",
+        "pid": 3319387,
+        "log": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/dual_resume_20261027_1300/new_train_15500_16000.log",
+        "started_at": "2026-10-27T05:00:09.048859+00:00"
+      }
+    ],
+    "training_location": "server DCU",
+    "loss": "process-local valid7/action_is_pad repair",
+    "automatic_promotion": false,
+    "updated_at": "2026-10-27T05:00:09.048870+00:00",
+    "lock_path": "/public/home/xdzs2026_b0154/dcu_workspace/.dcu_model_task.lock",
+    "lock_acquired_at": "2026-10-27T05:00:09.037315+00:00"
+  },
+  "audit": {
+    "status": "all_states_restored_before_first_update",
+    "source": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_repaired/checkpoints/015500",
+    "source_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+    "initial_step": 15500,
+    "target_step": 16000,
+    "batch_size": 8,
+    "skipped_duplicate_peft_wraps": 1,
+    "updates_completed": 100,
+    "timing_windows": [
+      {
+        "end_update": 50,
+        "seconds_for_50": 26.216570917982608
+      },
+      {
+        "end_update": 100,
+        "seconds_for_50": 25.887420492013916
+      }
+    ],
+    "limitation": "Native loader recreates iterator; within-epoch position is not saved.",
+    "original_forward_ast_sha256": "f14f68a11e817120665338dbd59b42af513eba51f334795fe28a900bb8ea8027",
+    "loss_arm": "repaired",
+    "loss_repair": {
+      "type": "real_action_and_episode_mask_loss",
+      "already_applied": false,
+      "original_forward_ast_sha256": "f14f68a11e817120665338dbd59b42af513eba51f334795fe28a900bb8ea8027",
+      "weights_modified": false,
+      "inference_modified": false,
+      "vision_modified": false,
+      "installed_packages_modified": false
+    },
+    "source_fixed_loss": {
+      "indices": [
+        0,
+        50,
+        100,
+        150,
+        200,
+        324,
+        339,
+        344
+      ],
+      "native_32dim_loss": 0.14870251715183258,
+      "valid_7dim_loss": 0.7766014337539673,
+      "runtime_objective": 0.7766014337539673,
+      "valid_times": 278,
+      "valid_denominator": 1946,
+      "mask_key": "action_is_pad",
+      "action_shape": [
+        8,
+        50,
+        7
+      ],
+      "noise_seed": 4242,
+      "time": 0.5
+    },
+    "model_tensors_verified": 74,
+    "model_load_max_error": 0.0,
+    "restored_step": 15500,
+    "optimizer_state_tensors_verified": 222,
+    "rng_state_tensors_verified": 8,
+    "optimizer_groups_identical": true,
+    "scheduler_state_identical": true,
+    "learning_rate": 1e-05,
+    "data_rng_sequence_sha256": "fe668a6614815812998215a84f8fcf4ea9df84c5c5029363a9b5e5870f276e72",
+    "batch8_preflight_passed": true,
+    "max_memory_allocated": 2684630016,
+    "max_memory_reserved": 2740977664,
+    "current_free_memory": 64712867840
+  },
+  "train_log_tail": "       | 58/500 [00:30<03:48,  1.94step/s]\nTraining:  12%|\u2588\u258f        | 59/500 [00:31<03:47,  1.94step/s]\nTraining:  12%|\u2588\u258f        | 60/500 [00:31<03:47,  1.93step/s]\nTraining:  12%|\u2588\u258f        | 61/500 [00:32<03:46,  1.93step/s]\nTraining:  12%|\u2588\u258f        | 62/500 [00:32<03:46,  1.93step/s]\nTraining:  13%|\u2588\u258e        | 63/500 [00:33<03:46,  1.93step/s]\nTraining:  13%|\u2588\u258e        | 64/500 [00:33<03:46,  1.92step/s]\nTraining:  13%|\u2588\u258e        | 65/500 [00:34<03:45,  1.93step/s]\nTraining:  13%|\u2588\u258e        | 66/500 [00:34<03:44,  1.93step/s]\nTraining:  13%|\u2588\u258e        | 67/500 [00:35<03:44,  1.93step/s]\nTraining:  14%|\u2588\u258e        | 68/500 [00:35<03:43,  1.93step/s]\nTraining:  14%|\u2588\u258d        | 69/500 [00:36<03:42,  1.94step/s]\nTraining:  14%|\u2588\u258d        | 70/500 [00:36<03:42,  1.93step/s]\nTraining:  14%|\u2588\u258d        | 71/500 [00:37<03:41,  1.93step/s]\nTraining:  14%|\u2588\u258d        | 72/500 [00:37<03:41,  1.94step/s]\nTraining:  15%|\u2588\u258d        | 73/500 [00:38<03:40,  1.94step/s]\nTraining:  15%|\u2588\u258d        | 74/500 [00:38<03:38,  1.95step/s]\nTraining:  15%|\u2588\u258c        | 75/500 [00:39<03:38,  1.94step/s]INFO 2026-10-27 13:01:34 ot_train.py:435 step:16K smpl:125K ep:424 epch:12.47 loss:0.784 grdn:1.789 lr:1.0e-05 updt_s:0.346 data_s:0.166\n\nTraining:  15%|\u2588\u258c        | 76/500 [00:40<03:37,  1.95step/s]\nTraining:  15%|\u2588\u258c        | 77/500 [00:40<03:38,  1.94step/s]\nTraining:  16%|\u2588\u258c        | 78/500 [00:41<03:38,  1.93step/s]\nTraining:  16%|\u2588\u258c        | 79/500 [00:41<03:38,  1.93step/s]\nTraining:  16%|\u2588\u258c        | 80/500 [00:42<03:37,  1.93step/s]\nTraining:  16%|\u2588\u258c        | 81/500 [00:42<03:36,  1.93step/s]\nTraining:  16%|\u2588\u258b        | 82/500 [00:43<03:35,  1.94step/s]\nTraining:  17%|\u2588\u258b        | 83/500 [00:43<03:35,  1.94step/s]\nTraining:  17%|\u2588\u258b        | 84/500 [00:44<03:35,  1.93step/s]\nTraining:  17%|\u2588\u258b        | 85/500 [00:44<03:34,  1.94step/s]\nTraining:  17%|\u2588\u258b        | 86/500 [00:45<03:34,  1.93step/s]\nTraining:  17%|\u2588\u258b        | 87/500 [00:45<03:34,  1.93step/s]\nTraining:  18%|\u2588\u258a        | 88/500 [00:46<03:33,  1.93step/s]\nTraining:  18%|\u2588\u258a        | 89/500 [00:46<03:33,  1.93step/s]\nTraining:  18%|\u2588\u258a        | 90/500 [00:47<03:32,  1.93step/s]\nTraining:  18%|\u2588\u258a        | 91/500 [00:47<03:31,  1.93step/s]\nTraining:  18%|\u2588\u258a        | 92/500 [00:48<03:30,  1.94step/s]\nTraining:  19%|\u2588\u258a        | 93/500 [00:48<03:31,  1.93step/s]\nTraining:  19%|\u2588\u2589        | 94/500 [00:49<03:31,  1.92step/s]\nTraining:  19%|\u2588\u2589        | 95/500 [00:49<03:30,  1.92step/s]\nTraining:  19%|\u2588\u2589        | 96/500 [00:50<03:29,  1.93step/s]\nTraining:  19%|\u2588\u2589        | 97/500 [00:50<03:28,  1.93step/s]\nTraining:  20%|\u2588\u2589        | 98/500 [00:51<03:28,  1.93step/s]\nTraining:  20%|\u2588\u2589        | 99/500 [00:51<03:27,  1.93step/s]\nTraining:  20%|\u2588\u2588        | 100/500 [00:52<03:29,  1.91step/s]INFO 2026-10-27 13:01:47 ot_train.py:435 step:16K smpl:125K ep:425 epch:12.49 loss:0.790 grdn:1.635 lr:1.0e-05 updt_s:0.347 data_s:0.167\n\nTraining:  20%|\u2588\u2588        | 101/500 [00:52<03:28,  1.91step/s]\nTraining:  20%|\u2588\u2588        | 102/500 [00:53<03:27,  1.92step/s]\nTraining:  21%|\u2588\u2588        | 103/500 [00:54<03:26,  1.92step/s]\nTraining:  21%|\u2588\u2588        | 104/500 [00:54<03:26,  1.92step/s]\nTraining:  21%|\u2588\u2588        | 105/500 [00:55<03:26,  1.92step/s]\nTraining:  21%|\u2588\u2588        | 106/500 [00:55<03:25,  1.92step/s]\nTraining:  21%|\u2588\u2588\u258f       | 107/500 [00:56<03:25,  1.92step/s]\nTraining:  22%|\u2588\u2588\u258f       | 108/500 [00:56<03:24,  1.92step/s]\nTraining:  22%|\u2588\u2588\u258f       | 109/500 [00:57<03:24,  1.92step/s]\nTraining:  22%|\u2588\u2588\u258f       | 110/500 [00:57<03:23,  1.92step/s]\nTraining:  22%|\u2588\u2588\u258f       | 111/500 [00:58<03:22,  1.92step/s]\nTraining:  22%|\u2588\u2588\u258f       | 112/500 [00:58<03:22,  1.92step/s]\nTraining:  23%|\u2588\u2588\u258e       | 113/500 [00:59<03:21,  1.92step/s]\nTraining:  23%|\u2588\u2588\u258e       | 114/500 [00:59<03:21,  1.92step/s]\nTraining:  23%|\u2588\u2588\u258e       | 115/500 [01:00<03:20,  1.92step/s]\nTraining:  23%|\u2588\u2588\u258e       | 116/500 [01:00<03:19,  1.93step/s]\nTraining:  23%|\u2588\u2588\u258e       | 117/500 [01:01<03:18,  1.93step/s]\nTraining:  24%|\u2588\u2588\u258e       | 118/500 [01:01<03:17,  1.94step/s]\nTraining:  24%|\u2588\u2588\u258d       | 119/500 [01:02<03:16,  1.94step/s]\nTraining:  24%|\u2588\u2588\u258d       | 120/500 [01:02<03:16,  1.94step/s]\nTraining:  24%|\u2588\u2588\u258d       | 121/500 [01:03<03:15,  1.94step/s]\nTraining:  24%|\u2588\u2588\u258d       | 122/500 [01:03<03:15,  1.94step/s]\nTraining:  25%|\u2588\u2588\u258d       | 123/500 [01:04<03:15,  1.93step/s]\nTraining:  25%|\u2588\u2588\u258d       | 124/500 [01:04<03:16,  1.91step/s]\nTraining:  25%|\u2588\u2588\u258c       | 125/500 [01:05<03:15,  1.92step/s]INFO 2026-10-27 13:02:00 ot_train.py:435 step:16K smpl:125K ep:425 epch:12.51 loss:0.783 grdn:1.628 lr:1.0e-05 updt_s:0.348 data_s:0.168\n\nTraining:  25%|\u2588\u2588\u258c       | 126/500 [01:05<03:15,  1.91step/s]\nTraining:  25%|\u2588\u2588\u258c       | 127/500 [01:06<03:14,  1.92step/s]\nTraining:  26%|\u2588\u2588\u258c       | 128/500 [01:07<03:13,  1.92step/s]\nTraining:  26%|\u2588\u2588\u258c       | 129/500 [01:07<03:13,  1.92step/s]\nTraining:  26%|\u2588\u2588\u258c       | 130/500 [01:08<03:11,  1.93step/s]\nTraining:  26%|\u2588\u2588\u258c       | 131/500 [01:08<03:10,  1.94step/s]\nTraining:  26%|\u2588\u2588\u258b       | 132/500 [01:09<03:10,  1.93step/s]",
+  "controller_process_state": "State:\tS (sleeping)",
+  "model_lock_held": true
+}

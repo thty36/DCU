@@ -1,0 +1,232 @@
+{
+  "captured_at": "2026-10-23T19:32:46.930945+08:00",
+  "snapshot_only": true,
+  "target_clean_successes": 20,
+  "best_complete_clean_successes": 18,
+  "target_reached": false,
+  "current_joint_status": "training_running",
+  "current_stage": "train",
+  "last_logged_training_step": 979,
+  "planned_training_steps": 3000,
+  "training_log_excerpt": [
+    "Training:  33%|\u2588\u2588\u2588\u258e      | 977/3000 [24:52<54:43,  1.62s/step]",
+    "Training:  33%|\u2588\u2588\u2588\u258e      | 978/3000 [24:54<55:55,  1.66s/step]",
+    "Training:  33%|\u2588\u2588\u2588\u258e      | 979/3000 [24:56<56:10,  1.67s/step]"
+  ],
+  "next_queue": "outputs/grasp_phase_feedback_search_20261023/experiment.json",
+  "documents_only": true,
+  "model_weights_and_runtime_not_included": true,
+  "formal_DCU_validation": false,
+  "complete_fault_reports": [
+    {
+      "report": "D:\\project\\DCU\\outputs\\fault_robustness_20261022\\baseline_eval.json",
+      "checkpoint": "D:\\project\\DCU\\exports\\clean80_20261022",
+      "counts": {
+        "clean": 16,
+        "image": 0,
+        "image2": 4
+      },
+      "by_fault_mode": {
+        "clean": {
+          "normal": {
+            "successes": 16,
+            "episodes": 20
+          }
+        },
+        "image": {
+          "zero": {
+            "successes": 0,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 0,
+            "episodes": 10
+          }
+        },
+        "image2": {
+          "zero": {
+            "successes": 4,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 0,
+            "episodes": 10
+          }
+        }
+      },
+      "score": 38.0,
+      "fault_successes": 4,
+      "fault_episodes": 40,
+      "fault_average": 0.1,
+      "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+      "chunk_size": 10,
+      "n_action_steps": 10,
+      "num_inference_steps": 1,
+      "action_sampling": null,
+      "camera_health": null,
+      "grasp_recovery": null,
+      "gripper_hysteresis": null,
+      "adapter_selection": null,
+      "grasp_phase_feedback": null
+    },
+    {
+      "report": "D:\\project\\DCU\\outputs\\matched_fault_evaluation_20261023\\native_step1500_all60.json",
+      "checkpoint": "D:\\project\\DCU\\outputs\\matched_fault_training_20261023\\train\\checkpoints\\001500\\pretrained_model",
+      "counts": {
+        "clean": 13,
+        "image": 12,
+        "image2": 5
+      },
+      "by_fault_mode": {
+        "clean": {
+          "normal": {
+            "successes": 13,
+            "episodes": 20
+          }
+        },
+        "image": {
+          "zero": {
+            "successes": 9,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 3,
+            "episodes": 10
+          }
+        },
+        "image2": {
+          "zero": {
+            "successes": 3,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 2,
+            "episodes": 10
+          }
+        }
+      },
+      "score": 51.5,
+      "fault_successes": 17,
+      "fault_episodes": 40,
+      "fault_average": 0.425,
+      "adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+      "chunk_size": 10,
+      "n_action_steps": 10,
+      "num_inference_steps": 1,
+      "action_sampling": null,
+      "camera_health": null,
+      "grasp_recovery": null,
+      "gripper_hysteresis": null,
+      "adapter_selection": null,
+      "grasp_phase_feedback": null
+    },
+    {
+      "report": "D:\\project\\DCU\\outputs\\dual_route_evaluation_20261023\\raw_route_all60.json",
+      "checkpoint": "D:\\project\\DCU\\exports\\clean80_20261022",
+      "counts": {
+        "clean": 18,
+        "image": 10,
+        "image2": 7
+      },
+      "by_fault_mode": {
+        "clean": {
+          "normal": {
+            "successes": 18,
+            "episodes": 20
+          }
+        },
+        "image": {
+          "zero": {
+            "successes": 9,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 1,
+            "episodes": 10
+          }
+        },
+        "image2": {
+          "zero": {
+            "successes": 3,
+            "episodes": 10
+          },
+          "freeze": {
+            "successes": 4,
+            "episodes": 10
+          }
+        }
+      },
+      "score": 61.5,
+      "fault_successes": 17,
+      "fault_episodes": 40,
+      "fault_average": 0.425,
+      "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+      "chunk_size": 10,
+      "n_action_steps": 10,
+      "num_inference_steps": 10,
+      "action_sampling": null,
+      "camera_health": null,
+      "grasp_recovery": {
+        "type": "empty_grasp_open_replan",
+        "version": 1,
+        "finger_gap_m": 0.01,
+        "consecutive_close_commands": 8,
+        "open_control_steps": 10,
+        "max_retries": 3,
+        "source_sha256": "b9b981c225e85932ce6309057fc030f241e06be2ffac196fd5488b938c95c582"
+      },
+      "gripper_hysteresis": null,
+      "adapter_selection": {
+        "type": "camera_health_adapter_selection",
+        "version": 1,
+        "clean_adapter": "default",
+        "fault_adapter": "fault",
+        "clean_inference_steps": 10,
+        "fault_inference_steps": 1,
+        "clean_action_steps": 10,
+        "fault_action_steps": 10,
+        "fault_adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+        "detector": {
+          "type": "initial_frame_health_mask",
+          "version": 1,
+          "min_frames": 3,
+          "normalized_state_motion": 0.05
+        },
+        "keep_raw_camera_inputs": true,
+        "switch_once_per_episode": true,
+        "flush_actions_on_switch": true,
+        "implementation_sha256": "c4b3ec773ce63b236a33e643817c8379b33fad00cbce3696124ff54f0b66bcb9",
+        "load_audit": {
+          "clean_path": "D:\\project\\DCU\\exports\\clean80_20261022",
+          "fault_path": "D:\\project\\DCU\\outputs\\matched_fault_training_20261023\\train\\checkpoints\\001500\\pretrained_model",
+          "base_path": "D:\\project\\DCU\\models\\smolvla_base",
+          "clean_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+          "fault_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+          "processor_state_sha256": {
+            "policy_preprocessor_step_5_normalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+            "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+          },
+          "loader_source_sha256": "f52abfffd6a2074f25dd2dce54e8a3b643c61e5e042fbe65ce8a0e63acfb4f4d",
+          "clean_before_load": {
+            "adapter_name": "default",
+            "tensors_verified": 74,
+            "max_error": 0.0
+          },
+          "fault_after_load": {
+            "adapter_name": "fault",
+            "tensors_verified": 234,
+            "max_error": 0.0
+          },
+          "clean_after_load": {
+            "adapter_name": "default",
+            "tensors_verified": 74,
+            "max_error": 0.0
+          }
+        },
+        "detector_source_sha256": "29ec892c6f865c4717b88e3df20824a2768036791063c7c0369cdf4d917cff1e"
+      },
+      "grasp_phase_feedback": null
+    }
+  ],
+  "note": "Recheck live jobs before starting. This snapshot is not evidence that a process remains alive."
+}

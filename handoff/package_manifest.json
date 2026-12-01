@@ -1,0 +1,32 @@
+{
+  "purpose": "Documentation and verified handoff snapshot only; model/data/image assets are not included.",
+  "files": {
+    "README.md": {
+      "bytes": 633,
+      "sha256": "3aa7837c2ab163095fac5fceb1d7ad0cf028ff9da191670914bbc479e8ce7cd2"
+    },
+    "DCU_CONTAINER_MANUAL.md": {
+      "bytes": 14946,
+      "sha256": "f8be7842a492e4f8ee45c5800f83b0a82479aafcce9b89d7d4d9954ad2c15df5"
+    },
+    "NEXT_AGENT_TASKS.md": {
+      "bytes": 10638,
+      "sha256": "42238ad1f1242a60303666499369285cd27255a658897bb765e1af7b1e648406"
+    },
+    "FORWARD_TO_AGENT.md": {
+      "bytes": 3957,
+      "sha256": "49bac277b9a58f86d622a23a97fb45a7e2e49fd26b4b20f5bb45f34ec364b635"
+    },
+    "handoff_snapshot_20261023.json": {
+      "bytes": 5620,
+      "sha256": "427d749cda82bfce1bdc5c5117605ccffde0a399a2937060feb4f674d10fbfeb"
+    }
+  },
+  "validation": {
+    "utf8": true,
+    "powershell_blocks_syntax_checked": 5,
+    "bash_blocks_executed": false,
+    "docker_start_pull_or_training_examples_executed": false,
+    "read_only_docker_version_probe": "Performed; Docker engine named pipe unavailable."
+  }
+}

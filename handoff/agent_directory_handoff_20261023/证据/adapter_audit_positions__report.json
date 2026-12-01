@@ -1,0 +1,349 @@
+{
+  "status": "load_forward_backward_optimizer_passed",
+  "started_at": "2026-10-23T15:04:30.791941+00:00",
+  "scope": "Five original task2 training frames and four camera corruptions; not LIBERO task success",
+  "versions": {
+    "torch": "2.9.0+das.opt1.dtk2604",
+    "lerobot": "0.4.4",
+    "peft": "0.21.2",
+    "transformers": "4.57.6"
+  },
+  "hip": "6.3.26093",
+  "adapters": [
+    {
+      "name": "clean",
+      "status": "passed",
+      "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+      "adapter_tensor_count": 74,
+      "adapter_load_max_error": 0.0,
+      "base_checkpoint_strict": true,
+      "image_runtime_ignored_config_fields": [
+        "pretrained_revision"
+      ],
+      "num_inference_steps": 10,
+      "load_seconds": 25.75210155802779,
+      "predictions": [
+        {
+          "key": "normal_000",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 4.409236648003571,
+          "physical_first_action": [
+            0.41279321908950806,
+            0.12727580964565277,
+            0.09313478320837021,
+            -0.02135707065463066,
+            0.0355999656021595,
+            -0.03138022497296333,
+            -1.0264488458633423
+          ]
+        },
+        {
+          "key": "normal_050",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.3887820419622585,
+          "physical_first_action": [
+            0.3649473190307617,
+            -0.0554550439119339,
+            -0.19804002344608307,
+            -3.7609017454087734e-05,
+            0.11000165343284607,
+            -0.2285403460264206,
+            -0.9903066158294678
+          ]
+        },
+        {
+          "key": "normal_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.38844829401932657,
+          "physical_first_action": [
+            0.1780654489994049,
+            0.10884169489145279,
+            0.02188221365213394,
+            -0.02165854349732399,
+            0.021670591086149216,
+            -0.0122175682336092,
+            0.9315088987350464
+          ]
+        },
+        {
+          "key": "normal_150",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.3885665569687262,
+          "physical_first_action": [
+            0.014440961182117462,
+            0.42482998967170715,
+            -0.07244634628295898,
+            -0.04409598931670189,
+            -0.03631499037146568,
+            -0.03678728640079498,
+            0.9057329297065735
+          ]
+        },
+        {
+          "key": "normal_200",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.3882731110788882,
+          "physical_first_action": [
+            0.030277371406555176,
+            0.6426914930343628,
+            0.10095765441656113,
+            -0.03477957472205162,
+            -0.000832987017929554,
+            -0.012250663712620735,
+            0.9508127570152283
+          ]
+        }
+      ],
+      "training_smoke": {
+        "precision": "bfloat16",
+        "loss": 0.3753378093242645,
+        "trainable_tensors": 74,
+        "trainable_parameters": 2970624,
+        "finite_gradient_tensors": 74,
+        "nonzero_B_gradients": 37,
+        "optimizer_step_performed": true,
+        "scratch_update_only": true,
+        "checked_parameter": "base_model.model.model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.lora_B.default.weight",
+        "max_parameter_change": 1.000240445137024e-06,
+        "checkpoint_file_unchanged": true
+      },
+      "max_memory_allocated": 1455309824
+    },
+    {
+      "name": "fault",
+      "status": "passed",
+      "adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+      "adapter_tensor_count": 234,
+      "adapter_load_max_error": 0.0,
+      "base_checkpoint_strict": true,
+      "image_runtime_ignored_config_fields": [
+        "pretrained_revision"
+      ],
+      "num_inference_steps": 1,
+      "load_seconds": 26.03981385997031,
+      "predictions": [
+        {
+          "key": "normal_000",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11438203905709088,
+          "physical_first_action": [
+            0.32405704259872437,
+            0.03477834165096283,
+            0.038546495139598846,
+            -0.0076078069396317005,
+            0.04606809467077255,
+            -0.005459014326334,
+            -0.9886299967765808
+          ]
+        },
+        {
+          "key": "normal_050",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11212428205180913,
+          "physical_first_action": [
+            0.29055139422416687,
+            -0.1507571041584015,
+            -0.2201204001903534,
+            0.027322929352521896,
+            0.10805210471153259,
+            -0.23083887994289398,
+            -1.0018779039382935
+          ]
+        },
+        {
+          "key": "normal_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11141265695914626,
+          "physical_first_action": [
+            0.01721632108092308,
+            0.049138933420181274,
+            -0.012572139501571655,
+            0.001962409121915698,
+            0.011654982343316078,
+            -0.005667886696755886,
+            0.22095999121665955
+          ]
+        },
+        {
+          "key": "normal_150",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11204742093104869,
+          "physical_first_action": [
+            -0.1842069923877716,
+            0.4018106162548065,
+            -0.16005708277225494,
+            0.0010797271970659494,
+            -0.053924310952425,
+            -0.03159598261117935,
+            1.1525709629058838
+          ]
+        },
+        {
+          "key": "normal_200",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11210323101840913,
+          "physical_first_action": [
+            -0.10464715212583542,
+            0.40011870861053467,
+            0.06454204767942429,
+            -0.01591675356030464,
+            0.007815818302333355,
+            0.014844384044408798,
+            1.1216678619384766
+          ]
+        },
+        {
+          "key": "main_zero_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.1116620529210195,
+          "physical_first_action": [
+            -0.18193209171295166,
+            0.1670028567314148,
+            -0.023282699286937714,
+            -0.033289313316345215,
+            -0.0064749764278531075,
+            -0.010879935696721077,
+            -0.24662181735038757
+          ]
+        },
+        {
+          "key": "main_freeze_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.11189578706398606,
+          "physical_first_action": [
+            -0.08868461102247238,
+            0.08775920420885086,
+            -0.1295538991689682,
+            -0.015521511435508728,
+            -0.01257652323693037,
+            -0.014922904781997204,
+            -0.7322202324867249
+          ]
+        },
+        {
+          "key": "wrist_zero_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.1119853489799425,
+          "physical_first_action": [
+            0.0478164441883564,
+            0.05752402916550636,
+            -0.07472937554121017,
+            -0.00429420405998826,
+            0.012897868640720844,
+            -0.011981014162302017,
+            -0.1588384509086609
+          ]
+        },
+        {
+          "key": "wrist_freeze_100",
+          "shape": [
+            1,
+            10,
+            7
+          ],
+          "finite": true,
+          "seconds": 0.112388776964508,
+          "physical_first_action": [
+            0.018888939172029495,
+            0.06567877531051636,
+            -0.05510534718632698,
+            0.004190081264823675,
+            0.005784292239695787,
+            -0.010365087538957596,
+            -0.2488006353378296
+          ]
+        }
+      ],
+      "training_smoke": {
+        "precision": "bfloat16",
+        "loss": 0.3998965919017792,
+        "trainable_tensors": 234,
+        "trainable_parameters": 14054400,
+        "finite_gradient_tensors": 234,
+        "nonzero_B_gradients": 117,
+        "optimizer_step_performed": true,
+        "scratch_update_only": true,
+        "checked_parameter": "base_model.model.model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.lora_B.default.weight",
+        "max_parameter_change": 1.000240445137024e-06,
+        "checkpoint_file_unchanged": true
+      },
+      "max_memory_allocated": 1538537472
+    }
+  ],
+  "checkpoint_files_modified": false,
+  "source_sha256": "20272bcd7ff2537920e7823e6a24596feb18913ce74dc777a3793888c2b2ebec",
+  "vision_compatibility": {
+    "type": "training_runtime_vision_positions",
+    "training_transformers": "5.5.4",
+    "image_transformers": "4.57.6",
+    "original_forward_ast_sha256": "ad58e1587885be4209ebedf30fde7f36c9ee7e2ad9ec9085adf861e57ba94159",
+    "weights_modified": false
+  },
+  "training_loss_scope": "Image0.4.4 loss; formal continuation requires training-objective alignment",
+  "device": "BW"
+}

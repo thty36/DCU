@@ -1,0 +1,43 @@
+{
+  "job_id": "dual_resume_20261027_1300",
+  "status": "prepared_not_uploaded_or_started",
+  "remote_root": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/dual_resume_20261027_1300",
+  "source_step": 2300,
+  "candidate_step": 2500,
+  "source_sha256": "1d25e5495d7710a39e06cfc06c8940b981a04e8d409e9d6439e03a1a1ed3f7ba",
+  "candidate_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+  "bundle": {
+    "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\candidate2500.zip",
+    "bytes": 168950560,
+    "sha256": "123b3decc00e05e0c8daabba21e4100278f4cbd10a4c6cfdb09de8b0d5d0756f"
+  },
+  "training_location": "local Windows CUDA",
+  "validation_location": "server DCU",
+  "training_recovery_source_step": 2400,
+  "logical_round_durable_updates": 200,
+  "server_model_lock": "/public/home/xdzs2026_b0154/dcu_workspace/.dcu_model_task.lock",
+  "server_environment": "source /public/home/xdzs2026_b0154/activate_dcu.sh; vendor PEFT0.21.2",
+  "adapter_loader_directory": "/public/home/xdzs2026_b0154/dcu_workspace/scripts",
+  "initial_state_ids": [
+    1,
+    11
+  ],
+  "scenarios": [
+    "clean",
+    "image",
+    "image2"
+  ],
+  "seed": 42,
+  "max_steps": 500,
+  "clean_inference_steps": 10,
+  "fault_inference_steps": 1,
+  "n_action_steps": 10,
+  "fault_input_mode": "zero",
+  "empty_grasp_recovery": true,
+  "automatic_promotion": false,
+  "files": {
+    "legacy_placement_telemetry_v2.py": "d3da0d39c780f39b06a38bac6b93f5dbc89ee2accaaa87f699ee99288fea68dc",
+    "run_legacy_validation.py": "aad3105144b6508bbfca78ed7b3dd21993f0a117852c232457f476f0f3756af2"
+  },
+  "next_action": "Restore Edge CDP; read native_state and global lock first; upload archive with chunk SHA; start legacy controller once only, queued on existing lock. Never restart native training solely from historical local snapshot."
+}

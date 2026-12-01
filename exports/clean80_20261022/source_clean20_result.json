@@ -1,0 +1,226 @@
+{
+  "per_episode": {
+    "clean": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  "episode_details": {
+    "clean": [
+      {
+        "init_state_id": 0,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 271,
+        "seconds": 13.88986873626709
+      },
+      {
+        "init_state_id": 1,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 239,
+        "seconds": 8.014755010604858
+      },
+      {
+        "init_state_id": 2,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 239,
+        "seconds": 8.171968221664429
+      },
+      {
+        "init_state_id": 3,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 244,
+        "seconds": 8.305838823318481
+      },
+      {
+        "init_state_id": 4,
+        "fault_mode": "normal",
+        "success": false,
+        "steps": 500,
+        "seconds": 15.312021970748901
+      },
+      {
+        "init_state_id": 5,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 251,
+        "seconds": 8.225902318954468
+      },
+      {
+        "init_state_id": 6,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 270,
+        "seconds": 8.553586483001709
+      },
+      {
+        "init_state_id": 7,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 265,
+        "seconds": 8.399195194244385
+      },
+      {
+        "init_state_id": 8,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 253,
+        "seconds": 8.036301136016846
+      },
+      {
+        "init_state_id": 9,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 312,
+        "seconds": 9.605457305908203
+      },
+      {
+        "init_state_id": 10,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 245,
+        "seconds": 7.870912075042725
+      },
+      {
+        "init_state_id": 11,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 269,
+        "seconds": 8.413757801055908
+      },
+      {
+        "init_state_id": 12,
+        "fault_mode": "normal",
+        "success": false,
+        "steps": 500,
+        "seconds": 14.230877161026001
+      },
+      {
+        "init_state_id": 13,
+        "fault_mode": "normal",
+        "success": false,
+        "steps": 500,
+        "seconds": 15.248517274856567
+      },
+      {
+        "init_state_id": 14,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 280,
+        "seconds": 8.618526697158813
+      },
+      {
+        "init_state_id": 15,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 249,
+        "seconds": 7.923916578292847
+      },
+      {
+        "init_state_id": 16,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 271,
+        "seconds": 8.605433464050293
+      },
+      {
+        "init_state_id": 17,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 252,
+        "seconds": 8.093528270721436
+      },
+      {
+        "init_state_id": 18,
+        "fault_mode": "normal",
+        "success": false,
+        "steps": 500,
+        "seconds": 15.078479528427124
+      },
+      {
+        "init_state_id": 19,
+        "fault_mode": "normal",
+        "success": true,
+        "steps": 288,
+        "seconds": 9.097667217254639
+      }
+    ]
+  },
+  "summary": {
+    "clean": 0.8
+  },
+  "by_fault_mode": {
+    "clean": {
+      "normal": {
+        "successes": 16,
+        "episodes": 20
+      }
+    }
+  },
+  "score": null,
+  "complete": true,
+  "metadata": {
+    "policy_path": "D:\\project\\DCU\\outputs\\clean_continue10k_20261022\\round_02\\checkpoints\\001000\\pretrained_model",
+    "device": "cuda",
+    "episodes_per_scenario": 20,
+    "max_steps": 500,
+    "policy_seed": 42,
+    "suite": "libero_10",
+    "task_id": 9,
+    "control_mode": "relative",
+    "init_state_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_action_steps": 10,
+    "chunk_size": 10,
+    "num_inference_steps": 1,
+    "fault_schedule": "first half zero; second half first-frame freeze",
+    "full_protocol": false,
+    "platform": "nt",
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "started_at": "2026-10-22T13:06:12.169042+00:00",
+    "evaluation_script_sha256": "7e27ce8491186caabe1ca8c6afb8aed5f3a8eef51949b6e22b3fcc1d443f1b2e"
+  },
+  "elapsed_seconds": 200.01044917106628
+}

@@ -1,0 +1,9 @@
+{
+  "TaskName": "DCU-Hourly-Train-Validate",
+  "Account": "DESKTOP-18PTV4B\\fanchengpeng",
+  "State": "Running",
+  "Interval": "PT1H",
+  "MultipleInstances": "IgnoreNew",
+  "FirstRunTriggered": true,
+  "NextRunBeijing": "2026-10-26T01:25:27.0000000+08:00"
+}

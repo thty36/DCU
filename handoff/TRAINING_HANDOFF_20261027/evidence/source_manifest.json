@@ -1,0 +1,107 @@
+{
+  "old_2500_state.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\state.json",
+    "bytes": 14187,
+    "sha256": "56b03d818eafd7c3083e055b024c2e080a2d3528f24443e2dd485dd831022f1e"
+  },
+  "old_2500_manifest.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\checkpoints\\002500\\manifest.json",
+    "bytes": 1578,
+    "sha256": "3f03dc01956aa90e487713746a652cbd1887d67ebb1d13ca75378fe32a4ff253"
+  },
+  "old_2500_recipe.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\checkpoints\\002500\\recipe.json",
+    "bytes": 622,
+    "sha256": "b1df8e749ff19758fb87739a42d8596d5730fe57154cea607428e3a2a225a2f7"
+  },
+  "old_2500_audit.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\local_candidate_audit.json",
+    "bytes": 3333,
+    "sha256": "b37927670559804ad7f9717f7b5effe68742bbec3eb744f5ebe51ef647f61ea0"
+  },
+  "old_recovery_audit.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\recovery_audit.json",
+    "bytes": 817,
+    "sha256": "a2de2a28ec1d59594aa5f09819d7c0de59dd44f5d6bba5defc987d4258b24ed8"
+  },
+  "old_fixed_batch_audit.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_audit_v2.json",
+    "bytes": 10487,
+    "sha256": "6a50cfb1b69d903d8d5820909d21366a3a027e7f1f6bcbbd21472da60df63242"
+  },
+  "old_server_handoff.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\server_handoff.json",
+    "bytes": 1988,
+    "sha256": "93bd22564259c0321098fbeb2f48896c5b9c58dda3f2bb992e1273be9238b7b4"
+  },
+  "old_transfer_manifest.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\transfer_manifest.json",
+    "bytes": 169,
+    "sha256": "beeaee2a46ca57557ae25bef050a70179244ea31ea9755f8ca9ec46f999673f5"
+  },
+  "new_last_observation_1302.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\progress4_data.json",
+    "bytes": 9490,
+    "sha256": "206ff3a66a36fa3726af60124df5e9335f5b29161cd10b953b17297611edb0d3"
+  },
+  "new_controller.py": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\server_scripts\\run_native_resume.py",
+    "bytes": 5004,
+    "sha256": "948527a05741970302e03be55d2b5a9328e1bbae01b2e24fb96b614c1e732ec3"
+  },
+  "old_validation_controller.py": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\server_scripts\\run_legacy_validation.py",
+    "bytes": 7404,
+    "sha256": "aad3105144b6508bbfca78ed7b3dd21993f0a117852c232457f476f0f3756af2"
+  },
+  "new_loss_repair.py": {
+    "original_path": "D:\\project\\DCU\\scripts\\native_valid_action_loss.py",
+    "bytes": 3602,
+    "sha256": "2d64074fb285f6d8dd8cfad30c25790cdf060ccc8a2419501bab910419718dee"
+  },
+  "new_runtime_manifest.json": {
+    "original_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\server_scripts\\dual_runtime_manifest_20261025.json",
+    "bytes": 1334,
+    "sha256": "7dbdcdbe50cabde2ac9144e3d285fa9adcbc63644cf5753f3dbc672225ada110"
+  },
+  "control_snapshot.json": {
+    "original_path": "D:\\agent对话\\DCU\\控制.json",
+    "bytes": 1546,
+    "sha256": "97641fb7c212a5900b124c87f64f052f81a723f62231eca70f7e0b038249ca29"
+  },
+  "old_job_snapshot.json": {
+    "original_path": "D:\\agent对话\\DCU\\老模型续训任务.json",
+    "bytes": 2913,
+    "sha256": "a2b7fa1f68ecceb1b7c0200e83b6b8c015cf63e3e62a26da25e3640c8a30f309"
+  },
+  "new_job_snapshot.json": {
+    "original_path": "D:\\agent对话\\DCU\\新模型续训任务.json",
+    "bytes": 1820,
+    "sha256": "e931ddfc1075c5cd466b672a2e8fe45f214a1aaa0dd4bcfb31ae54e98f36ec10"
+  },
+  "training_state_snapshot.json": {
+    "original_path": "D:\\agent对话\\DCU\\训练状态.json",
+    "bytes": 46939,
+    "sha256": "531a099493489e38ea4c0e43e9bf1baa2cb4f15c566fa94d1c9f4b398c3c0911"
+  },
+  "scheduler_state_snapshot.json": {
+    "original_path": "D:\\agent对话\\DCU\\调度状态.json",
+    "bytes": 1084,
+    "sha256": "379e7ea688c11fb65c0d92e41dd7ca7d060bcdd5b82b0d751b2a98e033f1b923"
+  },
+  "task_instructions_snapshot.md": {
+    "original_path": "D:\\project\\DCU\\automation\\dcu_hourly\\TASK.md",
+    "bytes": 13389,
+    "sha256": "ff25e9c1d8324eaa7060fec36b7137cb2586a14cb320b5c9b923fb00aacc335d"
+  },
+  "original_course_snapshot.md": {
+    "original_path": "D:\\实验室\\DCU\\校内赛环境配置-实力流程2\\新账号实操流程.md",
+    "bytes": 5851,
+    "sha256": "b6367a8f1962b0e77ede6fdbd2899ed29b354bf047f3e4284e88988b80d2c557"
+  },
+  "old_latest_followup_report.md": {
+    "original_path": "D:\\agent对话\\DCU\\轮次\\dual_resume_20261027_1300\\接管_20261027_151843_7c4bc7\\本轮报告.md",
+    "bytes": 7507,
+    "sha256": "e78cbdd9963d265b42d263315d2f1e052bba684f680b2c88332dc909b58c6fc8"
+  }
+}

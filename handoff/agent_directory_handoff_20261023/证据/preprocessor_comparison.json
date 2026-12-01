@@ -1,0 +1,46 @@
+{
+  "observation.state": {
+    "shape": [
+      1,
+      8
+    ],
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "observation.images.camera1": {
+    "shape": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "observation.images.camera2": {
+    "shape": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "observation.language.tokens": {
+    "shape": [
+      1,
+      48
+    ],
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "observation.language.attention_mask": {
+    "shape": [
+      1,
+      48
+    ],
+    "exact": true,
+    "max_abs_difference": 0.0
+  }
+}

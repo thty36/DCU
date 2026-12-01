@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-10-23T23:24:16+08:00",
+  "status": "real_dcu_model_and_six_episode_validation_complete_full60_running",
+  "pilot_counts": {
+    "clean": 2,
+    "image": 0,
+    "image2": 1
+  },
+  "pilot_episodes_per_scenario": 2,
+  "pilot_is_full_protocol": false,
+  "full60_status": "full60_running",
+  "full60_pid": 8880,
+  "full60_snapshot": {
+    "image": {
+      "completed": 10,
+      "successes": 6
+    }
+  },
+  "full60_score": null,
+  "training_smoke": "Real BF16 backward plus disposable optimizer step passed for both adapters; formal continuation needs loss alignment",
+  "cross_runtime": "Visual positions compatibility reduces major drift; residual normalized action difference up to0.111; no bitwise equivalence claim",
+  "preprocessor": "Identical raw input: normalized state, both images, token IDs and attention mask bit-exact on CPU",
+  "limitations": [
+    "Pilot uses two states per scenario, fault split0:black1:freeze; not official full20 allocation",
+    "The same DCU main-black state0 failed in pilot and succeeded in full60; repeated-run differences need investigation",
+    "Local normal100% target not achieved; historical best18/20 and latest matched runtime16/20"
+  ],
+  "background_job_detached_verified": true
+}

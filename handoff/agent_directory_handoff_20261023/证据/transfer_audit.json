@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "ca390f29966e5740bdfddba171849af7ead78e253f12537c12be28ab8ad8892a",
+  "verified_files": 30,
+  "base_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "dependency_probe_returncode": 0,
+  "dependency_probe_stdout": "{\"peft\": \"0.21.2\", \"peft_path\": \"/public/home/thty36/dcu_validation_20261023/vendor/peft/__init__.py\", \"torch\": \"2.9.0\", \"hip\": \"6.3.26093\", \"transformers\": \"4.57.6\"}\n",
+  "dependency_probe_stderr": "",
+  "vendor_torch_unchanged": true
+}

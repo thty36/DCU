@@ -1,0 +1,364 @@
+{
+  "status": "completed",
+  "phase": "awaiting_server_upload",
+  "pid": 9432,
+  "started_at": "2026-10-27T07:23:17.185871+00:00",
+  "source_checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\old_training\\checkpoints\\002400",
+  "lock_path": "D:\\project\\DCU\\automation\\dcu_hourly\\.local_old_model_task.lock",
+  "initial_step": 2400,
+  "target_step": 2500,
+  "updates_completed": 100,
+  "checkpoints": [
+    {
+      "step": 2500,
+      "checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\checkpoints\\002500\\pretrained_model",
+      "adapter_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+      "files": {
+        "recipe.json": {
+          "bytes": 622,
+          "sha256": "b1df8e749ff19758fb87739a42d8596d5730fe57154cea607428e3a2a225a2f7"
+        },
+        "training_state.pt": {
+          "bytes": 112666025,
+          "sha256": "78652371ad3ad267faaab4bde34c3ef6ef1bea5ad07eeba88f697bf3b66af8ab"
+        },
+        "pretrained_model/adapter_config.json": {
+          "bytes": 1374,
+          "sha256": "c252c5272196493b1d4d8f94b1e760c14c7a26c75ebd9d70f9c1f33472f8386e"
+        },
+        "pretrained_model/adapter_model.safetensors": {
+          "bytes": 56254160,
+          "sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b"
+        },
+        "pretrained_model/config.json": {
+          "bytes": 2073,
+          "sha256": "1d79bb0bdd1622d2d8deb1e6f574ebebf86635cfab125735a0429d90741bd861"
+        },
+        "pretrained_model/policy_postprocessor.json": {
+          "bytes": 691,
+          "sha256": "68d350fd71551e0760d07142f4c02bed7c80a1d7eae808f9276bc81b4ef76dd4"
+        },
+        "pretrained_model/policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+          "bytes": 7668,
+          "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+        },
+        "pretrained_model/policy_preprocessor.json": {
+          "bytes": 1947,
+          "sha256": "c175c0f48705b8d7ff9fed42024eebc185fd52a28a9727e19b70a5d0648efe22"
+        },
+        "pretrained_model/policy_preprocessor_step_5_normalizer_processor.safetensors": {
+          "bytes": 7668,
+          "sha256": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+        },
+        "pretrained_model/README.md": {
+          "bytes": 5074,
+          "sha256": "4b5e2ab50b7fec2a70b7d11fea46e994291d876788d42255cc09104385db04ea"
+        }
+      },
+      "load_audit": {
+        "adapter_name": "default",
+        "tensors_verified": 234,
+        "max_error": 0.0
+      }
+    }
+  ],
+  "training_location": "local Windows CUDA",
+  "source_sha256": "4ff8e872c8ddff07b9ef7d6a81d0ac93478865453c4f61caf1e49069f5017e0e",
+  "microbatch": 1,
+  "gradient_accumulation": 8,
+  "effective_sample_slots_per_update": 8,
+  "loss_semantics": "LeRobot0.6.1 native valid7 action_is_pad global denominator",
+  "rng_backend_change": "CUDA-to-CUDA RNG restored; preceding HIP-to-CUDA reset preserved in provenance",
+  "labels_modified": false,
+  "learning_rate": 1e-06,
+  "camera_mix": {
+    "clean": 0.125,
+    "main_zero": 0.375,
+    "wrist_zero": 0.5
+  },
+  "control_snapshot": {
+    "enabled": true,
+    "new_updates_per_arm_first_round": 500,
+    "new_updates_per_round": 500,
+    "old_optimizer_updates_per_round": 200,
+    "new_batch_size": 8,
+    "local_old_microbatch": 1,
+    "local_old_gradient_accumulation": 8,
+    "new_learning_rate": 1e-05,
+    "old_learning_rate": 1e-06,
+    "timezone": "Asia/Shanghai",
+    "notes": "Frequency is managed by the registered hourly Windows task. Preserve stable checkpoints.",
+    "old_training_enabled": true,
+    "old_training_independent_of_server_diagnosis": true,
+    "active_old_job_request": "D:\\agent\u5bf9\u8bdd\\DCU\\\u8001\u6a21\u578b\u7eed\u8bad\u4efb\u52a1.json",
+    "latest_user_instruction": "\u7528\u6237\u6700\u65b0\u6388\u6743\uff08\u672c\u804a\u5929\u201c\u7ee7\u7eed\u8bad\u7ec3\u201d\uff0c2026-10-27\u63a5\u7eed\u843d\u5b9e\uff09\uff1a\u670d\u52a1\u5668\u65b0\u6a21\u578b\u4ece\u4fee\u6b6315500\u6709\u9650\u7eed\u8bad500\u6b65\u81f316000\uff1b\u672c\u673a\u8001\u6a21\u578b\u4ece\u5df2\u9a8c\u8bc12300\u6709\u9650\u7eed\u8bad200\u6b65\u81f32500\uff0c\u7136\u540e\u4e0a\u4f20\u670d\u52a1\u5668\u914d\u5bf9\u9a8c\u8bc1\u3002\u4e24\u7aef\u5404\u81ea\u6301\u9501\uff0c\u53ef\u5e76\u884c\uff1b\u670d\u52a1\u5668\u65b0\u8bad\u7ec3\u548c\u8001\u9a8c\u8bc1\u5171\u4eab\u539f\u9501\u6392\u961f\u3002\u6b64\u524d\u63a8\u7406\u91cd\u590d\u6027\u8bca\u65ad\u7ee7\u7eed\u4fdd\u7559\u8bc1\u636e\uff0c\u4f46\u4e0d\u518d\u4f5c\u4e3a\u8fd9\u8f6e\u6709\u9650\u65b0\u8bad\u7ec3\u7684\u524d\u7f6e\u963b\u585e\u3002\u7981\u6b62\u91cd\u590d\u542f\u52a8\u8be5\u8f6e\uff0c\u5148\u63a5\u7ba1\u65b0\u6a21\u578b\u7eed\u8bad\u4efb\u52a1.json\u3001\u8001\u6a21\u578b\u7eed\u8bad\u4efb\u52a1.json\u6307\u5411\u7684\u5b9e\u9645\u72b6\u6001\u3002\u65b0\u6a21\u578b\u7ee7\u7eed\u5b89\u88c5\u5df2\u7ecf\u9a8c\u8bc1\u7684\u8fdb\u7a0b\u5185\u6709\u65487\u7ef4\u635f\u5931\u4fee\u590d\uff0c\u4fdd\u7559\u539f\u59cb\u6587\u4ef6\u53ca\u6240\u6709\u6765\u6e90\u6743\u91cd\u3002\u65e7\u5019\u9009\u672a\u5b8c\u6210\u9a8c\u8bc1\u524d\u4e0d\u5f00\u4e0b\u4e00\u4e2a\u8001\u5019\u9009\uff0clatest_trained\u548cbest_validated\u5206\u5f00\u3002",
+    "new_training_enabled": true,
+    "new_training_independent_of_diagnosis": true,
+    "active_new_job_request": "D:\\agent\u5bf9\u8bdd\\DCU\\\u65b0\u6a21\u578b\u7eed\u8bad\u4efb\u52a1.json"
+  },
+  "updated_at": "2026-10-27T07:27:43.135387+00:00",
+  "environment": {
+    "torch": "2.11.0+cu130",
+    "lerobot": "0.6.1",
+    "peft": "0.21.2",
+    "transformers": "5.5.4"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "native_forward_source_sha256": "0c45a474b3cfe3f949acdf7d404944b7a62950e58068910262bea0484e0371d0",
+  "adapter_contract": {
+    "clean_path": "D:\\project\\DCU\\automation\\dcu_hourly\\sources\\old_clean",
+    "fault_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\old_training\\checkpoints\\002400\\pretrained_model",
+    "base_path": "D:\\project\\DCU\\models\\smolvla_base",
+    "clean_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "fault_sha256": "508baef8142775122373d167d2f8b7e1dad20b5dbcb96fe11490aa71f6e570c3",
+    "processor_state_sha256": {
+      "policy_preprocessor_step_5_normalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+      "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+    },
+    "loader_source_sha256": "f52abfffd6a2074f25dd2dce54e8a3b643c61e5e042fbe65ce8a0e63acfb4f4d"
+  },
+  "dataset": {
+    "root": "D:\\project\\DCU\\data\\libero_local",
+    "revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+    "episodes": [
+      2,
+      3,
+      34,
+      35,
+      44,
+      59,
+      80,
+      84,
+      99,
+      123,
+      126,
+      139,
+      140,
+      142,
+      145,
+      164,
+      173,
+      178,
+      186,
+      193,
+      217,
+      226,
+      230,
+      245,
+      269,
+      276,
+      282,
+      285,
+      312,
+      324,
+      339,
+      342,
+      357,
+      365
+    ],
+    "frames": 9990,
+    "task_index": 2,
+    "task_text": "put the yellow and white mug in the microwave and close it",
+    "rotation": "unchanged native dataset; fixture pixel hashes checked against server"
+  },
+  "preprocessing_reference": {
+    "0": {
+      "action": {
+        "max_abs_error": 0.0
+      },
+      "action_is_pad": {
+        "max_abs_error": 0.0
+      },
+      "observation.state": {
+        "max_abs_error": 0.0
+      },
+      "observation.images.camera1": {
+        "sha256": "13574fc469076bf43ac15c2c2014806bed94895bfe07c1d85693cc65ff927ab4",
+        "equal_to_server_fixture": true
+      },
+      "observation.images.camera2": {
+        "sha256": "4c13edf785bfd76a8363224fa7cce536aa1f07d7f8e3552d4376078d44e813bc",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.tokens": {
+        "sha256": "a21b295a8281310bc31652cfecabdc3ebb8e5f04c1b78da2f6fe34af789b9c7e",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.attention_mask": {
+        "sha256": "99106f810c45209729e4c91f6e3db2b2d66a87fc1863aee8747d60adb81e4e09",
+        "equal_to_server_fixture": true
+      }
+    },
+    "50": {
+      "action": {
+        "max_abs_error": 0.0
+      },
+      "action_is_pad": {
+        "max_abs_error": 0.0
+      },
+      "observation.state": {
+        "max_abs_error": 0.0
+      },
+      "observation.images.camera1": {
+        "sha256": "422c7af941aabd1e7346a52797965d96d556ed0cf430e5a073844816627d10c9",
+        "equal_to_server_fixture": true
+      },
+      "observation.images.camera2": {
+        "sha256": "259bf292a532bc0a82bf61e9819f22f155cc63aaab7e942cc16df37631a79d48",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.tokens": {
+        "sha256": "a21b295a8281310bc31652cfecabdc3ebb8e5f04c1b78da2f6fe34af789b9c7e",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.attention_mask": {
+        "sha256": "99106f810c45209729e4c91f6e3db2b2d66a87fc1863aee8747d60adb81e4e09",
+        "equal_to_server_fixture": true
+      }
+    },
+    "100": {
+      "action": {
+        "max_abs_error": 0.0
+      },
+      "action_is_pad": {
+        "max_abs_error": 0.0
+      },
+      "observation.state": {
+        "max_abs_error": 0.0
+      },
+      "observation.images.camera1": {
+        "sha256": "9d7ebbd42653a1aaa1462ffdcb55bd4392e88ac2af2bde678950636c6a601293",
+        "equal_to_server_fixture": true
+      },
+      "observation.images.camera2": {
+        "sha256": "d04bbeb502795e9c3d712f5e8ea28ecbe32f35bff3ad9432d25fccd5c42fed58",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.tokens": {
+        "sha256": "a21b295a8281310bc31652cfecabdc3ebb8e5f04c1b78da2f6fe34af789b9c7e",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.attention_mask": {
+        "sha256": "99106f810c45209729e4c91f6e3db2b2d66a87fc1863aee8747d60adb81e4e09",
+        "equal_to_server_fixture": true
+      }
+    },
+    "150": {
+      "action": {
+        "max_abs_error": 0.0
+      },
+      "action_is_pad": {
+        "max_abs_error": 0.0
+      },
+      "observation.state": {
+        "max_abs_error": 0.0
+      },
+      "observation.images.camera1": {
+        "sha256": "1b26b8be0506d8303a326ec28e2f958b66c809529ba5eff6b36f11d0531f896d",
+        "equal_to_server_fixture": true
+      },
+      "observation.images.camera2": {
+        "sha256": "8cbbce1667e204b2c2c0b5466478659f7dfd80935aff86c4e7ce32ce3cb36199",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.tokens": {
+        "sha256": "a21b295a8281310bc31652cfecabdc3ebb8e5f04c1b78da2f6fe34af789b9c7e",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.attention_mask": {
+        "sha256": "99106f810c45209729e4c91f6e3db2b2d66a87fc1863aee8747d60adb81e4e09",
+        "equal_to_server_fixture": true
+      }
+    },
+    "200": {
+      "action": {
+        "max_abs_error": 0.0
+      },
+      "action_is_pad": {
+        "max_abs_error": 0.0
+      },
+      "observation.state": {
+        "max_abs_error": 0.0
+      },
+      "observation.images.camera1": {
+        "sha256": "8c5d209e5465468457ec5aa5ff3476c033d0e33180703d508d02d5909b23670d",
+        "equal_to_server_fixture": true
+      },
+      "observation.images.camera2": {
+        "sha256": "4a04a6c25a6b783aff8d08957f890f58958480228ad8ef165cf4fabf52c0bf13",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.tokens": {
+        "sha256": "a21b295a8281310bc31652cfecabdc3ebb8e5f04c1b78da2f6fe34af789b9c7e",
+        "equal_to_server_fixture": true
+      },
+      "observation.language.attention_mask": {
+        "sha256": "99106f810c45209729e4c91f6e3db2b2d66a87fc1863aee8747d60adb81e4e09",
+        "equal_to_server_fixture": true
+      }
+    }
+  },
+  "load_transport": "strict CPU checkpoint load, then whole policy to CUDA",
+  "adapter_load": {
+    "adapter_name": "default",
+    "tensors_verified": 234,
+    "max_error": 0.0
+  },
+  "resume_audit": {
+    "optimizer_parameter_names_identical": true,
+    "optimizer_tensors_verified": 702,
+    "optimizer_steps": 2400,
+    "cpu_rng_restored": true,
+    "pcg64_restored": true,
+    "device_rng_restored": true,
+    "cuda_seed": null,
+    "source_rng_device_lengths": [
+      16
+    ]
+  },
+  "completed_step": 2500,
+  "latest": {
+    "step": 2500,
+    "incremental_updates": 100,
+    "loss_valid7": 0.13347375858575106,
+    "grad_norm": 1.2363901138305664,
+    "lr": 1e-06,
+    "seconds": 225.57800000000134,
+    "phase_sample_slots": 800,
+    "phase_augmentation_counts": {
+      "clean": 106,
+      "wrist_zero": 406,
+      "main_zero": 288
+    },
+    "max_memory_allocated": 1364931072,
+    "free_memory": 10039066624,
+    "indices": [
+      3931,
+      9890,
+      3440,
+      7678,
+      9341,
+      3368,
+      1788,
+      9644
+    ],
+    "valid_times_per_microbatch": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "candidate": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\checkpoints\\002500\\pretrained_model",
+  "bundle": {
+    "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\candidate2500.zip",
+    "bytes": 168950560,
+    "sha256": "123b3decc00e05e0c8daabba21e4100278f4cbd10a4c6cfdb09de8b0d5d0756f"
+  },
+  "finished_at": "2026-10-27T07:27:43.135387+00:00",
+  "automatic_promotion": false
+}

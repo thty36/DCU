@@ -1,0 +1,30 @@
+{
+  "asset_sha256": {
+    "task": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+    "initial_states": "6b75c8d4d1e1c40b5d99c78ceea380d99ccffb0a484a4cb2d3153488a0afbbe2"
+  },
+  "heads": {
+    "clean": {
+      "path": "dcu_workspace/payload/clean",
+      "sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227"
+    },
+    "original_fault": {
+      "path": "dcu_workspace/payload/fault",
+      "sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e"
+    },
+    "step3100": {
+      "path": "smolvla_start/migration/ckpt3100",
+      "sha256": "d9466b4ef916d71d22114b14bdc4a7e89c28ebbc77b2daaed2e9f517920bb219"
+    },
+    "c01_wrist": {
+      "path": "smolvla_start/document_runs/wrist_sweep_20261031_0040/models/M07_C01/training/checkpoints/001500/pretrained_model",
+      "sha256": "94ddbeb5b600ab161ce5ef2becf2b010b82e105d7cb198084ed20bc2722cf8cd"
+    }
+  },
+  "candidates": {
+    "clean_lora": {"default": "clean"},
+    "original_dual": {"default": "clean", "fault": "original_fault"},
+    "step3100_dual": {"default": "clean", "fault": "step3100"},
+    "c01_triple": {"default": "clean", "fault": "step3100", "wrist": "c01_wrist"}
+  }
+}

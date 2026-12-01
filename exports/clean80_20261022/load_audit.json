@@ -1,0 +1,292 @@
+{
+  "policy_path": "D:\\project\\DCU\\exports\\clean80_20261022",
+  "frames": 9990,
+  "fps": 10.0,
+  "chunk_size": 10,
+  "n_action_steps": 10,
+  "num_steps": 1,
+  "task_indices": [
+    2
+  ],
+  "configured_state_shape": [
+    8
+  ],
+  "configured_cameras": [
+    "observation.images.camera1",
+    "observation.images.camera2"
+  ],
+  "adapter_B_norms": {
+    "base_model.model.model.action_in_proj.lora_B.weight": 8.306375503540039,
+    "base_model.model.model.action_out_proj.lora_B.weight": 0.08629405498504639,
+    "base_model.model.model.action_time_mlp_in.lora_B.weight": 4.668227672576904,
+    "base_model.model.model.action_time_mlp_out.lora_B.weight": 4.830511093139648,
+    "base_model.model.model.state_proj.lora_B.weight": 9.879133224487305,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.lora_B.weight": 8.329318046569824,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.0.self_attn.v_proj.lora_B.weight": 3.5616109371185303,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.1.self_attn.q_proj.lora_B.weight": 9.527931213378906,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.1.self_attn.v_proj.lora_B.weight": 7.549185752868652,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.10.self_attn.q_proj.lora_B.weight": 10.42776870727539,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.10.self_attn.v_proj.lora_B.weight": 5.289369583129883,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.11.self_attn.q_proj.lora_B.weight": 10.94452953338623,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.11.self_attn.v_proj.lora_B.weight": 6.848000526428223,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.12.self_attn.q_proj.lora_B.weight": 10.704869270324707,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.12.self_attn.v_proj.lora_B.weight": 4.974845886230469,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.13.self_attn.q_proj.lora_B.weight": 10.682308197021484,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.13.self_attn.v_proj.lora_B.weight": 7.090205669403076,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.14.self_attn.q_proj.lora_B.weight": 10.31237506866455,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.14.self_attn.v_proj.lora_B.weight": 3.712956666946411,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.15.self_attn.q_proj.lora_B.weight": 10.444037437438965,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.15.self_attn.v_proj.lora_B.weight": 6.154202938079834,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.2.self_attn.q_proj.lora_B.weight": 9.651313781738281,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.2.self_attn.v_proj.lora_B.weight": 5.164854526519775,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.3.self_attn.q_proj.lora_B.weight": 10.057591438293457,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.3.self_attn.v_proj.lora_B.weight": 6.132674694061279,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.4.self_attn.q_proj.lora_B.weight": 9.354302406311035,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.4.self_attn.v_proj.lora_B.weight": 4.639985084533691,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.5.self_attn.q_proj.lora_B.weight": 10.022003173828125,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.5.self_attn.v_proj.lora_B.weight": 6.218050956726074,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.6.self_attn.q_proj.lora_B.weight": 10.3253173828125,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.6.self_attn.v_proj.lora_B.weight": 5.209849834442139,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.7.self_attn.q_proj.lora_B.weight": 10.599452018737793,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.7.self_attn.v_proj.lora_B.weight": 6.521507263183594,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.8.self_attn.q_proj.lora_B.weight": 10.403578758239746,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.8.self_attn.v_proj.lora_B.weight": 5.2801432609558105,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.9.self_attn.q_proj.lora_B.weight": 10.577595710754395,
+    "base_model.model.model.vlm_with_expert.lm_expert.layers.9.self_attn.v_proj.lora_B.weight": 7.023268699645996
+  },
+  "adapter_tensors_verified": 74,
+  "adapter_load_max_error": 0.0,
+  "note": "Five training frames only: an interface audit, not a held-out performance estimate.",
+  "frames_checked": [
+    {
+      "index": 0,
+      "episode": 2,
+      "frame": 0,
+      "raw_state": [
+        -0.1979077309370041,
+        -0.01393167581409216,
+        1.177176833152771,
+        3.139777421951294,
+        -0.0014786205720156431,
+        -0.09248349815607071,
+        0.038787126541137695,
+        -0.03878888860344887
+      ],
+      "normalized_state_shape": [
+        1,
+        8
+      ],
+      "padded_state_shape": [
+        1,
+        32
+      ],
+      "actual_camera_count": 2,
+      "action_roundtrip_max_error": 1.4901161193847656e-08,
+      "chunk_normalized_mse": 0.10667192190885544,
+      "first10_normalized_mse": 0.10667192190885544,
+      "expert_action_first": [
+        0.19285714626312256,
+        0.0026785715017467737,
+        -0.0,
+        0.0,
+        0.034285712987184525,
+        -0.0,
+        -1.0
+      ],
+      "predicted_action_first": [
+        0.24152061343193054,
+        0.059235937893390656,
+        0.04290204495191574,
+        -0.015302756801247597,
+        0.03623417019844055,
+        -0.007835517637431622,
+        -1.0859439373016357
+      ],
+      "gripper_sign_accuracy": 1.0
+    },
+    {
+      "index": 50,
+      "episode": 2,
+      "frame": 50,
+      "raw_state": [
+        -0.017653118818998337,
+        -0.03155376389622688,
+        1.1061766147613525,
+        3.168148994445801,
+        -1.9416191577911377,
+        -0.8991063833236694,
+        0.040013398975133896,
+        -0.03964826464653015
+      ],
+      "normalized_state_shape": [
+        1,
+        8
+      ],
+      "padded_state_shape": [
+        1,
+        32
+      ],
+      "actual_camera_count": 2,
+      "action_roundtrip_max_error": 1.4901161193847656e-08,
+      "chunk_normalized_mse": 0.051456768065690994,
+      "first10_normalized_mse": 0.051456768065690994,
+      "expert_action_first": [
+        0.23839285969734192,
+        -0.13124999403953552,
+        -0.13928571343421936,
+        0.05249999836087227,
+        0.11249999701976776,
+        -0.2475000023841858,
+        -1.0
+      ],
+      "predicted_action_first": [
+        0.2580467760562897,
+        -0.16717922687530518,
+        -0.19906973838806152,
+        0.02989216148853302,
+        0.10900357365608215,
+        -0.27383843064308167,
+        -0.9625489711761475
+      ],
+      "gripper_sign_accuracy": 1.0
+    },
+    {
+      "index": 100,
+      "episode": 2,
+      "frame": 100,
+      "raw_state": [
+        -0.0017917196964845061,
+        -0.05561179295182228,
+        0.967532753944397,
+        2.766623020172119,
+        -2.3848092555999756,
+        -1.0572785139083862,
+        0.040006253868341446,
+        -0.039832502603530884
+      ],
+      "normalized_state_shape": [
+        1,
+        8
+      ],
+      "padded_state_shape": [
+        1,
+        32
+      ],
+      "actual_camera_count": 2,
+      "action_roundtrip_max_error": 1.4901161193847656e-08,
+      "chunk_normalized_mse": 0.056025292724370956,
+      "first10_normalized_mse": 0.056025292724370956,
+      "expert_action_first": [
+        0.15000000596046448,
+        0.07767856866121292,
+        -0.0,
+        0.0,
+        0.02142857201397419,
+        -0.0,
+        1.0
+      ],
+      "predicted_action_first": [
+        -0.03967524319887161,
+        -0.002859339118003845,
+        0.03821425884962082,
+        0.0009156816522590816,
+        0.015467965044081211,
+        -0.02732166461646557,
+        -0.2663363516330719
+      ],
+      "gripper_sign_accuracy": 0.8999999761581421
+    },
+    {
+      "index": 150,
+      "episode": 2,
+      "frame": 150,
+      "raw_state": [
+        -0.019355077296495438,
+        0.15949705243110657,
+        1.0475717782974243,
+        3.006207227706909,
+        -2.0510263442993164,
+        -1.6450304985046387,
+        0.010137498378753662,
+        -0.008622875437140465
+      ],
+      "normalized_state_shape": [
+        1,
+        8
+      ],
+      "padded_state_shape": [
+        1,
+        32
+      ],
+      "actual_camera_count": 2,
+      "action_roundtrip_max_error": 1.4901161193847656e-08,
+      "chunk_normalized_mse": 0.08733335882425308,
+      "first10_normalized_mse": 0.08733335882425308,
+      "expert_action_first": [
+        -0.23035714030265808,
+        0.5357142686843872,
+        -0.09107142686843872,
+        0.017142856493592262,
+        -0.10178571194410324,
+        -0.05249999836087227,
+        1.0
+      ],
+      "predicted_action_first": [
+        -0.1629909873008728,
+        0.4052944481372833,
+        -0.17262005805969238,
+        -0.013854116201400757,
+        -0.037845678627491,
+        -0.04416434466838837,
+        1.0554614067077637
+      ],
+      "gripper_sign_accuracy": 1.0
+    },
+    {
+      "index": 200,
+      "episode": 2,
+      "frame": 200,
+      "raw_state": [
+        -0.01936843991279602,
+        0.2058921754360199,
+        1.0296095609664917,
+        2.9730303287506104,
+        -2.0615618228912354,
+        -1.100699543952942,
+        0.012810777872800827,
+        -0.007177119143307209
+      ],
+      "normalized_state_shape": [
+        1,
+        8
+      ],
+      "padded_state_shape": [
+        1,
+        32
+      ],
+      "actual_camera_count": 2,
+      "action_roundtrip_max_error": 2.9802322387695312e-08,
+      "chunk_normalized_mse": 0.1577564775943756,
+      "first10_normalized_mse": 0.1577564775943756,
+      "expert_action_first": [
+        0.05892857164144516,
+        0.09642857313156128,
+        0.31339284777641296,
+        0.0,
+        0.01607142947614193,
+        -0.0,
+        1.0
+      ],
+      "predicted_action_first": [
+        -0.22832882404327393,
+        0.5337973833084106,
+        -0.08787516504526138,
+        -0.032004114240407944,
+        0.0008655227720737457,
+        0.008791916072368622,
+        0.9572424292564392
+      ],
+      "gripper_sign_accuracy": 1.0
+    }
+  ]
+}

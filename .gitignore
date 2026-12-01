@@ -1,0 +1,37 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.chart-data-*/
+
+# Large data / models / results (kept locally only)
+data/
+models/
+outputs/
+backups/
+tmp/
+logs/
+
+# Binary & heavy artifacts anywhere
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.safetensors
+*.zip
+*.7z
+*.tar
+*.gz
+*.parquet
+*.npz
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.pkl
+*.metadata
+*.log
+
+# Competition material (not redistributed)
+*.pdf

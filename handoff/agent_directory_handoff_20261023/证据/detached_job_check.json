@@ -1,0 +1,8 @@
+{
+  "kernel_pid": 100,
+  "kernel_session_id": 100,
+  "model_pid": 8880,
+  "model_session_id": 8767,
+  "detached_from_validation_kernel": true,
+  "queue_status": "full60_running"
+}

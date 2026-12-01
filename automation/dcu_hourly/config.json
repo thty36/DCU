@@ -1,0 +1,10 @@
+{
+  "task_name": "DCU-Hourly-Train-Validate",
+  "timezone": "Asia/Shanghai",
+  "interval_hours": 1,
+  "project_root": "D:\\project\\DCU",
+  "report_root": "D:\\agent对话\\DCU",
+  "task_prompt": "D:\\project\\DCU\\automation\\dcu_hourly\\TASK.md",
+  "codex_executable": "C:\\Users\\fanchengpeng\\AppData\\Local\\OpenAI\\Codex\\bin\\2993767bd1dfb009\\codex.exe",
+  "minimum_free_disk_gib": 20
+}

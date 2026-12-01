@@ -1,0 +1,13 @@
+{
+  "target": "D:\\agent对话\\DCU",
+  "created": [
+    "D:\\agent对话\\DCU\\README.md",
+    "D:\\agent对话\\DCU\\AGENTS.md",
+    "D:\\agent对话\\DCU\\讨论.md",
+    "D:\\agent对话\\DCU\\训练总览.md",
+    "D:\\agent对话\\DCU\\控制.json",
+    "D:\\agent对话\\DCU\\训练状态.json"
+  ],
+  "preserved": [],
+  "initial_evidence_files": 3
+}

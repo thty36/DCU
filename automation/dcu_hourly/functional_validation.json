@@ -1,0 +1,19 @@
+{
+  "task_name": "DCU-Hourly-Train-Validate",
+  "interval_hours": 1,
+  "timezone": "Asia/Shanghai",
+  "next_run_beijing": "2026-10-26T01:25:27.0000000+08:00",
+  "scheduler_xml_verified": true,
+  "unit_tests_passed": 6,
+  "single_instance_policy": "IgnoreNew",
+  "first_valid_agent_run_id": "20261026_002641_0dd4b7",
+  "first_valid_agent_status": "agent_running",
+  "training_completed_by_setup": false,
+  "initial_launch_issue_corrected": "Removed mutually exclusive --sandbox flag; --approve-for-me selects workspace-write with automatic review. Original failed startup log retained.",
+  "files_sha256": {
+    "hourly_runner.py": "d8f43396d29923d728cedc35c988e391809ed8882759dd554dd695b388bfd24e",
+    "TASK.md": "c7a57bc62c9a7c8acd4b693f3f714cb885029fb8ba81912985835a2def834388",
+    "config.json": "63007c7933c7a40151834f682b20efc760c76e857ea65f6103b38dc5e5e7e8ec",
+    "registered_task.xml": "c94af579186703e558a9e704f893412d23a23395aedf3aad778e489ae73617e7"
+  }
+}

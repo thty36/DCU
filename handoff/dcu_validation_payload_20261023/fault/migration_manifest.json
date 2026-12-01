@@ -1,0 +1,26 @@
+{
+  "source_checkpoint": "D:\\project\\DCU\\outputs\\matched_fault_training_20261023\\train\\checkpoints\\001500\\pretrained_model",
+  "base_path_relative_to_project_root": "models/smolvla_base",
+  "base_model_sha256": {
+    "model.safetensors": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "490ab239d96e263687c0b2e386a0afbc235a2eceb9857c36ed32f2f162a3e7c8",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "490ab239d96e263687c0b2e386a0afbc235a2eceb9857c36ed32f2f162a3e7c8"
+  },
+  "adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+  "source_adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+  "copied_runtime_file_sha256": {
+    "adapter_config.json": "c252c5272196493b1d4d8f94b1e760c14c7a26c75ebd9d70f9c1f33472f8386e",
+    "adapter_model.safetensors": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+    "config.json": "1d79bb0bdd1622d2d8deb1e6f574ebebf86635cfab125735a0429d90741bd861",
+    "policy_postprocessor.json": "68d350fd71551e0760d07142f4c02bed7c80a1d7eae808f9276bc81b4ef76dd4",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "policy_preprocessor.json": "c175c0f48705b8d7ff9fed42024eebc185fd52a28a9727e19b70a5d0648efe22",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+  },
+  "target_hardware_tested": false,
+  "inference_overrides": {
+    "num_steps": 1,
+    "n_action_steps": 10
+  },
+  "note": "Run from project root; transfer base model, tokenizer/VLM HF cache and compatible code/runtime too."
+}

@@ -1,0 +1,6 @@
+{
+  "status": "needs_attention",
+  "at": "2026-10-26T14:18:10+08:00",
+  "reason": "free_disk_below_limit",
+  "training_started": false
+}

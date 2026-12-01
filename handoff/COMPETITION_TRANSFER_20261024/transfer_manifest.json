@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-10-24T07:08:44.349990+00:00",
+  "classification": "runnable_reference_baseline_not_final_qualified_model",
+  "current_DCU_account_role": "validation_account_not_competition_account",
+  "uploaded_to_competition_account": false,
+  "competition_account_entry": null,
+  "weights_origin": "Local NVIDIA training; realDCU validation account execution verified",
+  "official_training_eligibility_established": false,
+  "normal20_target_met": false,
+  "controlled_local_counts": {
+    "clean": 15,
+    "main": 16,
+    "wrist": 10
+  },
+  "controlled_local_internal_score": 69.0,
+  "base_model_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "base_model_included": false,
+  "complete_training_dataset_included": false,
+  "runtime_verified_file_count": 43,
+  "files": {
+    "baseline_runtime.zip": {
+      "bytes": 65181551,
+      "sha256": "562bf272a62d9f39be73cbc42b080650239df12203385716ad755bbd51062e5a"
+    },
+    "competition_stage_baseline.py": {
+      "bytes": 4404,
+      "sha256": "afa9d2714f29b5b776ac10ff128f6604ff8d9447ca1afa7bfa504d4c2bbd27df"
+    },
+    "README.md": {
+      "bytes": 6035,
+      "sha256": "f9af8f4235118e376488dd9f2b8bbf03422c67c69557d9abce367a6bad393a4f"
+    },
+    "simulation_assets.zip": {
+      "bytes": 459389631,
+      "sha256": "00a1157e56ffca6a830c3e9ad9d05b09b5ad7335c7d89c070fbc3ab5d36c51d1"
+    },
+    "simulation_wheels.zip": {
+      "bytes": 102362398,
+      "sha256": "fed9500e849428571877a83a40ea86adbd01d624206eb4d72591a39918d4548e"
+    },
+    "WORK_SUMMARY_AND_NEXT_20261024.md": {
+      "bytes": 9902,
+      "sha256": "8db03b8b0ab467c1b7de752214411ec014c181c74d89672c5c0e0a0f420261fb"
+    }
+  },
+  "document_updated_at": "2026-10-24T07:13:51.407269+00:00"
+}

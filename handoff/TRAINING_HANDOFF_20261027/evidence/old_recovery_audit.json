@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-27T15:23:16.891458+08:00",
+  "original_processes": [
+    {
+      "pid": 46704,
+      "active": false,
+      "open_process_error": 87
+    },
+    {
+      "pid": 8608,
+      "active": false,
+      "open_process_error": 87
+    }
+  ],
+  "local_lock_free": true,
+  "disk_free_gib": 66.98868560791016,
+  "ac_power": 1,
+  "interrupted_job_initial_step": 2300,
+  "last_recorded_step": 2480,
+  "last_durable_step": 2400,
+  "source_checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\old_training\\checkpoints\\002400",
+  "remaining_durable_updates": 100,
+  "interrupted_after_last_checkpoint_updates_at_least": 80,
+  "interruption_cause": "unknown",
+  "script_sha256": "4ff8e872c8ddff07b9ef7d6a81d0ac93478865453c4f61caf1e49069f5017e0e"
+}

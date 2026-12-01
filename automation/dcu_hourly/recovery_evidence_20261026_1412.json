@@ -1,0 +1,9 @@
+{
+  "run_id": "20261026_130148_880b77",
+  "pid": 28868,
+  "terminal_event": "turn.completed",
+  "summary_exists": true,
+  "summary_sha256": "d7ec5f18c8db8923a823d4a562fb422b73b88f69c286ad6ec89a7d2cdebe7959",
+  "cause_observed": "CLI remained alive more than50 minutes after completed turn; no further event appeared",
+  "new_runner_regressions_passed": 9
+}

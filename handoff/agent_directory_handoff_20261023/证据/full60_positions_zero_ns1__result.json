@@ -1,0 +1,1106 @@
+{
+  "per_episode": {
+    "image": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "episode_details": {
+    "image": [
+      {
+        "init_state_id": 0,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 240,
+        "seconds": 50.491936922073364,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 240
+          },
+          "camera_health": {
+            "observations": 240,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 240,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 240,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 1,
+        "fault_mode": "zero",
+        "success": false,
+        "steps": 500,
+        "seconds": 85.7863757610321,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 500
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 500,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 1,
+          "overridden_control_steps": 10,
+          "events": [
+            {
+              "control_step": 261,
+              "retry": 1,
+              "finger_gap_m": 0.009971683844923973,
+              "consecutive_close_commands": 187
+            }
+          ]
+        }
+      },
+      {
+        "init_state_id": 2,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 249,
+        "seconds": 47.40547776222229,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 249
+          },
+          "camera_health": {
+            "observations": 249,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 249,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 249,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 3,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 277,
+        "seconds": 52.16346764564514,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 277
+          },
+          "camera_health": {
+            "observations": 277,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 277,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 277,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 4,
+        "fault_mode": "zero",
+        "success": false,
+        "steps": 500,
+        "seconds": 84.32226920127869,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 500
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 500,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 5,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 264,
+        "seconds": 50.405555963516235,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 264
+          },
+          "camera_health": {
+            "observations": 264,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 264,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 264,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 6,
+        "fault_mode": "zero",
+        "success": false,
+        "steps": 500,
+        "seconds": 86.61610007286072,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 500
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 500,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 7,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 257,
+        "seconds": 48.90424990653992,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 257
+          },
+          "camera_health": {
+            "observations": 257,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 257,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 257,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 8,
+        "fault_mode": "zero",
+        "success": false,
+        "steps": 500,
+        "seconds": 86.12712955474854,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 500
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 500,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 1,
+          "overridden_control_steps": 10,
+          "events": [
+            {
+              "control_step": 102,
+              "retry": 1,
+              "finger_gap_m": 0.0098640201613307,
+              "consecutive_close_commands": 28
+            }
+          ]
+        }
+      },
+      {
+        "init_state_id": 9,
+        "fault_mode": "zero",
+        "success": true,
+        "steps": 238,
+        "seconds": 45.78068661689758,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 0,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "zero"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 238
+          },
+          "camera_health": {
+            "observations": 238,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "zero": 0
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 238,
+                "initial_freeze": 0
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 238,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 10,
+        "fault_mode": "freeze",
+        "success": false,
+        "steps": 500,
+        "seconds": 86.18548011779785,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 498
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 498
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 11,
+        "fault_mode": "freeze",
+        "success": true,
+        "steps": 240,
+        "seconds": 46.45376420021057,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 238
+          },
+          "camera_health": {
+            "observations": 240,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 238
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 240,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 12,
+        "fault_mode": "freeze",
+        "success": true,
+        "steps": 256,
+        "seconds": 49.634836196899414,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 254
+          },
+          "camera_health": {
+            "observations": 256,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 254
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 256,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 13,
+        "fault_mode": "freeze",
+        "success": false,
+        "steps": 500,
+        "seconds": 86.16218757629395,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 498
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 498
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 14,
+        "fault_mode": "freeze",
+        "success": true,
+        "steps": 249,
+        "seconds": 48.20339798927307,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 247
+          },
+          "camera_health": {
+            "observations": 249,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 247
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 249,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 15,
+        "fault_mode": "freeze",
+        "success": true,
+        "steps": 290,
+        "seconds": 54.945624351501465,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 288
+          },
+          "camera_health": {
+            "observations": 290,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 288
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 290,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 16,
+        "fault_mode": "freeze",
+        "success": true,
+        "steps": 279,
+        "seconds": 52.89677143096924,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 277
+          },
+          "camera_health": {
+            "observations": 279,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 277
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 279,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      },
+      {
+        "init_state_id": 17,
+        "fault_mode": "freeze",
+        "success": false,
+        "steps": 500,
+        "seconds": 86.3267080783844,
+        "adapter_selection": {
+          "active_adapter": "fault",
+          "switch_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "classification": "fault",
+          "decision_event": {
+            "control_step": 2,
+            "observed_bad_cameras": {
+              "observation.images.camera1": "initial_freeze"
+            }
+          },
+          "transformed_camera_steps": {
+            "observation.images.camera1": 498
+          },
+          "camera_health": {
+            "observations": 500,
+            "first_detection_control_step": {
+              "observation.images.camera1": {
+                "initial_freeze": 2
+              },
+              "observation.images.camera2": {}
+            },
+            "masked_steps": {
+              "observation.images.camera1": {
+                "zero": 0,
+                "initial_freeze": 498
+              },
+              "observation.images.camera2": {
+                "zero": 0,
+                "initial_freeze": 0
+              }
+            }
+          }
+        },
+        "grasp_recovery": {
+          "observations": 500,
+          "retries": 0,
+          "overridden_control_steps": 0,
+          "events": []
+        }
+      }
+    ]
+  },
+  "summary": {
+    "image": 0.6111111111111112
+  },
+  "by_fault_mode": {
+    "image": {
+      "freeze": {
+        "successes": 5,
+        "episodes": 8
+      },
+      "zero": {
+        "successes": 6,
+        "episodes": 10
+      }
+    }
+  },
+  "score": null,
+  "complete": false,
+  "metadata": {
+    "policy_path": "/public/home/thty36/dcu_validation_20261023/payload/clean",
+    "device": "cuda",
+    "episodes_per_scenario": 20,
+    "max_steps": 500,
+    "scenario_order": [
+      "image",
+      "image2",
+      "clean"
+    ],
+    "policy_seed": 42,
+    "suite": "libero_10",
+    "task_id": 9,
+    "control_mode": "relative",
+    "init_state_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_action_steps": 10,
+    "chunk_size": 10,
+    "num_inference_steps": 10,
+    "action_sampling": null,
+    "adapter_selection": {
+      "type": "camera_health_adapter_selection",
+      "version": 2,
+      "clean_adapter": "default",
+      "fault_adapter": "fault",
+      "clean_inference_steps": 10,
+      "fault_inference_steps": 1,
+      "clean_action_steps": 10,
+      "fault_action_steps": 10,
+      "fault_adapter_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+      "detector": {
+        "type": "initial_frame_health_mask",
+        "version": 1,
+        "min_frames": 3,
+        "normalized_state_motion": 0.05
+      },
+      "keep_raw_camera_inputs": false,
+      "startup": "clean",
+      "fault_input_mode": "zero",
+      "healthy_confirmation": "both cameras changed from their own initial frames; min_frames observations",
+      "switch_once_per_episode": true,
+      "flush_actions_on_switch": true,
+      "implementation_sha256": "387e3788644227edc03b4c2f340dec144dc9d334aa9c90c34fb2a6297fdaa4e3",
+      "load_audit": {
+        "clean_path": "/public/home/thty36/dcu_validation_20261023/payload/clean",
+        "fault_path": "/public/home/thty36/dcu_validation_20261023/payload/fault",
+        "base_path": "/root/smolvla/models/smolvla_base",
+        "clean_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+        "fault_sha256": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e",
+        "processor_state_sha256": {
+          "policy_preprocessor_step_5_normalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+          "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9"
+        },
+        "loader_source_sha256": "f52abfffd6a2074f25dd2dce54e8a3b643c61e5e042fbe65ce8a0e63acfb4f4d",
+        "clean_before_load": {
+          "adapter_name": "default",
+          "tensors_verified": 74,
+          "max_error": 0.0
+        },
+        "fault_after_load": {
+          "adapter_name": "fault",
+          "tensors_verified": 234,
+          "max_error": 0.0
+        },
+        "clean_after_load": {
+          "adapter_name": "default",
+          "tensors_verified": 74,
+          "max_error": 0.0
+        }
+      },
+      "detector_source_sha256": "29ec892c6f865c4717b88e3df20824a2768036791063c7c0369cdf4d917cff1e"
+    },
+    "grasp_phase_feedback": null,
+    "grasp_recovery": {
+      "type": "empty_grasp_open_replan",
+      "version": 1,
+      "finger_gap_m": 0.01,
+      "consecutive_close_commands": 8,
+      "open_control_steps": 10,
+      "max_retries": 3,
+      "source_sha256": "b9b981c225e85932ce6309057fc030f241e06be2ffac196fd5488b938c95c582"
+    },
+    "gripper_hysteresis": null,
+    "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "camera_health": null,
+    "fault_schedule": "first half zero; second half first-frame freeze",
+    "full_protocol": true,
+    "platform": "posix",
+    "torch": "2.9.0",
+    "hip": "6.3.26093",
+    "runtime_compatibility": "image LeRobot0.4.4; manual strict base+PEFT loader; original processors; software EGL bridge",
+    "render_context_bridge": {
+      "context": "mujoco.GLContext via robosuite interface",
+      "software_rendering": true,
+      "physics_modified": false
+    },
+    "vision_compatibility": {
+      "type": "training_runtime_vision_positions",
+      "training_transformers": "5.5.4",
+      "image_transformers": "4.57.6",
+      "original_forward_ast_sha256": "ad58e1587885be4209ebedf30fde7f36c9ee7e2ad9ec9085adf861e57ba94159",
+      "weights_modified": false
+    },
+    "flow_matching_source_sha256": "3bdbaeecbd0dd3908d08507c13ed3517e63d2a653555322e2428066efb77b5f4",
+    "gpu": "BW",
+    "started_at": "2026-10-23T15:14:50.218237+00:00",
+    "evaluation_script_sha256": "74c401636eaaa6bc63f0eba304665d169207283d06218432f0072b47a7eeab5c"
+  },
+  "elapsed_seconds": 1148.9755630493164
+}

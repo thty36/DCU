@@ -1,0 +1,18 @@
+{
+  "source": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\old_training\\checkpoints\\002400",
+  "source_adapter_sha256": "508baef8142775122373d167d2f8b7e1dad20b5dbcb96fe11490aa71f6e570c3",
+  "start": 2400,
+  "step": 2500,
+  "device_backend": "CUDA",
+  "microbatch": 1,
+  "gradient_accumulation": 8,
+  "lr": 1e-06,
+  "loss": "LeRobot0.6.1 native valid7/action_is_pad",
+  "camera_mix": {
+    "clean": 0.125,
+    "main_zero": 0.375,
+    "wrist_zero": 0.5
+  },
+  "labels_modified": false,
+  "script_sha256": "4ff8e872c8ddff07b9ef7d6a81d0ac93478865453c4f61caf1e49069f5017e0e"
+}

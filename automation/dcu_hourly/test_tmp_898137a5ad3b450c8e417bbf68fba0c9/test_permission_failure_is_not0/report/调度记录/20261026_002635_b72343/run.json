@@ -1,0 +1,29 @@
+{
+  "status": "launcher_failed",
+  "started_at": "2026-10-26T00:26:35+08:00",
+  "run_id": "20261026_002635_b72343",
+  "runner_pid": 58372,
+  "run_dir": "D:\\project\\DCU\\automation\\dcu_hourly\\test_tmp_898137a5ad3b450c8e417bbf68fba0c9\\test_permission_failure_is_not0\\report\\调度记录\\20261026_002635_b72343",
+  "command": [
+    "D:\\project\\DCU\\.venv\\Scripts\\python.exe",
+    "exec",
+    "--approve-for-me",
+    "--config",
+    "sandbox_workspace_write.network_access=true",
+    "--cd",
+    "D:\\project\\DCU\\automation\\dcu_hourly\\test_tmp_898137a5ad3b450c8e417bbf68fba0c9\\test_permission_failure_is_not0\\report",
+    "--add-dir",
+    "D:\\project\\DCU\\automation\\dcu_hourly\\test_tmp_898137a5ad3b450c8e417bbf68fba0c9\\test_permission_failure_is_not0\\project",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "--json",
+    "--color",
+    "never",
+    "--output-last-message",
+    "D:\\project\\DCU\\automation\\dcu_hourly\\test_tmp_898137a5ad3b450c8e417bbf68fba0c9\\test_permission_failure_is_not0\\report\\调度记录\\20261026_002635_b72343\\执行总结.md",
+    "-"
+  ],
+  "training_status": "not_yet_observed",
+  "finished_at": "2026-10-26T00:26:35+08:00",
+  "error": "PermissionError('explicit launch failure')"
+}

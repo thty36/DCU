@@ -1,0 +1,32 @@
+{
+  "status": "simulation_reset_step_render_passed",
+  "renderer_environment": {
+    "MUJOCO_GL": "egl",
+    "PYOPENGL_PLATFORM": "egl",
+    "LIBGL_ALWAYS_SOFTWARE": "1",
+    "EGL_PLATFORM": "surfaceless"
+  },
+  "gl_renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "mujoco_renderer": "passed",
+  "render_context_bridge": {
+    "context": "mujoco.GLContext via robosuite interface",
+    "software_rendering": true,
+    "physics_modified": false
+  },
+  "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "description": "put the yellow and white mug in the microwave and close it",
+  "initial_states": 50,
+  "camera_shapes": {
+    "image": [
+      256,
+      256,
+      3
+    ],
+    "image2": [
+      256,
+      256,
+      3
+    ]
+  },
+  "seconds": 9.453652658034116
+}

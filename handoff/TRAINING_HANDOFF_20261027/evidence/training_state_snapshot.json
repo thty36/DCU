@@ -1,0 +1,806 @@
+{
+  "status": "local_training_completed_server_access_blocked",
+  "created_at": "2026-10-26T00:23:31.092582+08:00",
+  "new": {
+    "latest_trained_step": 15500,
+    "source_checkpoint": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_repaired/checkpoints/015500",
+    "adapter_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+    "loss_repair_training_completed": true,
+    "source_paired_successes": 0,
+    "source_paired_episodes": 2,
+    "latest_trained": {
+      "step": 15500,
+      "adapter_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+      "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_repaired/checkpoints/015500",
+      "round": "round_0001",
+      "validation_status": "completed",
+      "local_copy": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0001\\downloads\\new_repaired\\checkpoints\\015500",
+      "validation_scope": "Diagnostic initial states6/7; 0/2; no target contact",
+      "archived_report": "D:\\agent对话\\DCU\\轮次\\round_0001_20261026_032528\\本轮报告.md",
+      "archived_report_previous": "D:\\agent对话\\DCU\\轮次\\round_0001_20261026_032528\\本轮报告.md"
+    },
+    "best_validated": {
+      "step": 15000,
+      "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step15000/checkpoints/015000",
+      "adapter_sha256": "e72d24b0ee17f9254cef818f8372e57c63bba733f33f67caa13ee04f4b9aec25",
+      "scope": "Retained reference: initial6/7 diagnostic 0/2; candidates also0/2; no automatic promotion",
+      "round": "source",
+      "promoted": false
+    },
+    "status": "remote_state_unverified",
+    "phase": "browser_access_blocked",
+    "controller_pid": 3319386,
+    "server_state_path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/dual_resume_20261027_1300/native_state.json",
+    "lock": "/public/home/xdzs2026_b0154/dcu_workspace/.dcu_model_task.lock",
+    "error": "blocked_edge_cdp_authorization_connection_timeout",
+    "next_action": "恢复Edge CDP后读取当前native_state、检查点和共享锁。禁止根据13:02历史快照重新启动15500→16000；接管已有训练/验证结果。",
+    "arms": {
+      "control": {
+        "updates_completed": 500,
+        "training_completed": true,
+        "checkpoints": [
+          {
+            "step": 15250,
+            "model_tensors": 74,
+            "changed_tensors": 74,
+            "optimizer_counters": 74,
+            "optimizer_step": 15250,
+            "sha256": "884de04f680ac7a40d7efeb00d9cedff529302f8a9a2fff35788ff0fe62eedc4"
+          },
+          {
+            "step": 15500,
+            "model_tensors": 74,
+            "changed_tensors": 74,
+            "optimizer_counters": 74,
+            "optimizer_step": 15500,
+            "sha256": "5e691a82b98c9fbeda8c739d97e1fb3e8f7032429effadac0f616fe6f70c7417"
+          }
+        ]
+      },
+      "repaired": {
+        "updates_completed": 500,
+        "training_completed": true,
+        "checkpoints": [
+          {
+            "step": 15250,
+            "model_tensors": 74,
+            "changed_tensors": 74,
+            "optimizer_counters": 74,
+            "optimizer_step": 15250,
+            "sha256": "d3d7e9951255a564f3c5f018e4c7f2ee9a756e1ef1d2df7278f24221307c070c"
+          },
+          {
+            "step": 15500,
+            "model_tensors": 74,
+            "changed_tensors": 74,
+            "optimizer_counters": 74,
+            "optimizer_step": 15500,
+            "sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92"
+          }
+        ]
+      }
+    },
+    "training_controller_error": "AssertionError()",
+    "evaluation_resume": {
+      "pid": 3268979,
+      "state": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/native_evaluation_state.json",
+      "stdout": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/native_evaluation_controller.log"
+    },
+    "validation_status": "unverified_browser_blocked",
+    "evaluation_controller_pid": 3268979,
+    "best_validated_note": "未因离线loss下降或0/2诊断结果自动晋级；原稳定模型保留",
+    "source_step": 15500,
+    "source_adapter_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+    "latest_trained_adapter_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+    "controller_process_alive": null,
+    "lock_held": null,
+    "actual_updates_this_round": null,
+    "diagnostic_pid": 3305644,
+    "diagnosis_state_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\downloads\\prefix_kv\\new_repaired\\state.json",
+    "training_status_this_round": "unverified_browser_blocked",
+    "diagnosis_status": "completed",
+    "latest_diagnosis": {
+      "round": "round_0007",
+      "status": "completed",
+      "report": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\本轮报告.md",
+      "metrics": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\指标.json",
+      "scope": "30 measured fixed-first-observation full samplings plus2 visual seeds;fixed-vision prefix-KV ABA;no complete episode or weight update",
+      "weight_updates": 0,
+      "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\artifacts\\diagnosis_completed_20261026_130148.zip",
+      "archive_sha256": "e5952fd881eafe2ec95a53a57ac584d46f1c70ab5d67e6c9d52353e460cb0b11",
+      "fixed_prefix_B_action_repeated_exactly_both_models": true,
+      "same_prefix_input_live_KV_varied_both_models": true,
+      "first_recorded_varying_KV_layer_zero_based": 3,
+      "next_action": "Hold observation, visual outputs, prefix embeddings, noise, and same-backend RNG fixed. Trace live prefix text layers0..3 with immediate/retained numeric snapshots of norm, q/k/v, attention, o_proj, residual and MLP to identify the first differing operation before/at layer3 KV. At least5 full samplings with matched before/after live controls; record actual input values, stride, offset and parameters without cloned-input substitution. Keep original sources/weights unchanged and account for instrumentation suppression. Do not repeat the cache experiment or same-parameter long training as a fix. Any proposed process-local correction must pass complete500-step paired diagnostic evaluations before success or promotion claims."
+    },
+    "previous_diagnosis": {
+      "round": "round_0002",
+      "report": "D:\\agent对话\\DCU\\轮次\\round_0002_20261026_042528\\本轮报告.md",
+      "weight_updates": 0,
+      "models": {
+        "source15000": {
+          "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step15000/checkpoints/015000/pretrained_model",
+          "adapter_sha256": "e72d24b0ee17f9254cef818f8372e57c63bba733f33f67caa13ee04f4b9aec25",
+          "loaded_tensors": 74,
+          "max_load_error": 0.0,
+          "processor_contract_identical": true,
+          "config_differences": {},
+          "runtime_checkpoint_explicitly_loaded_and_all_tensors_verified": true
+        },
+        "control15500": {
+          "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_control/checkpoints/015500/pretrained_model",
+          "adapter_sha256": "5e691a82b98c9fbeda8c739d97e1fb3e8f7032429effadac0f616fe6f70c7417",
+          "loaded_tensors": 74,
+          "max_load_error": 0.0,
+          "processor_contract_identical": true,
+          "config_differences": {
+            "pretrained_path": {
+              "source": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step14000/checkpoints/014000/pretrained_model",
+              "candidate": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step15000/checkpoints/015000/pretrained_model"
+            }
+          },
+          "runtime_checkpoint_explicitly_loaded_and_all_tensors_verified": true
+        },
+        "repaired15500": {
+          "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0001/new_repaired/checkpoints/015500/pretrained_model",
+          "adapter_sha256": "b4f1665c5f43d7955489fb5e0d33580636efe6cd13a82ff6e4c542614e21ba92",
+          "loaded_tensors": 74,
+          "max_load_error": 0.0,
+          "processor_contract_identical": true,
+          "config_differences": {
+            "pretrained_path": {
+              "source": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step14000/checkpoints/014000/pretrained_model",
+              "candidate": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/new_training/step15000/checkpoints/015000/pretrained_model"
+            }
+          },
+          "runtime_checkpoint_explicitly_loaded_and_all_tensors_verified": true
+        }
+      },
+      "scope": "in-sample demonstration frames; not closed-loop success evaluation"
+    },
+    "diagnostic_controller_pid": 3305643,
+    "diagnostic_process_alive": false,
+    "diagnosis_history": [
+      {
+        "round": "round_0003",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0003_20261026_052528\\本轮报告.md",
+        "scope": "18 frozen first-observation samples, no closed-loop episode or weight update",
+        "weight_updates": 0,
+        "sdpa_math_repeatability_fixed": false,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0003\\artifacts\\diagnosis_completed_20261026_082528.zip",
+        "archive_sha256": "93b3b50d7751aea4cfcb482d4db78d53997dcba1ff6ed232f16652954c47abc6",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0003_20261026_052528\\指标.json",
+        "next_action": "Freeze identical observation/noise and locate the first differing module output across vision residual/MLP, connector, eager expert and action projection; only then design one process-local deterministic-operation comparison. Do not repeat same-parameter long training."
+      },
+      {
+        "round": "round_0004",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0004_20261026_092528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0004_20261026_092528\\指标.json",
+        "scope": "36 frozen first-observation policy samples;105 isolated module replays;no closed-loop episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0004\\artifacts\\diagnosis_completed_20261026_092528.zip",
+        "archive_sha256": "0b109d7824dfad8f350d84af5de2d3cf64bcc64b5c37fccb9bb5e0ed945a2873",
+        "first_new_numeric_divergence": "vision_model.encoder.layers.10.self_attn.v_proj",
+        "old_numeric_instrumented_repeatability_does_not_establish_fix": true,
+        "next_action": "Freeze the live vision layer10 v_proj input, capture stride/storage_offset/alignment plus input/weight/bias values, and run a process-local A/B/A comparison of synchronization immediately before that projection (at least 5 complete samplings per arm, no cloned-input substitution). Require whole-policy valid7 repeatability and paired complete500-step diagnostic evaluation before claiming a fix or resuming same-parameter long training."
+      },
+      {
+        "round": "round_0005",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0005_20261026_102528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0005_20261026_102528\\指标.json",
+        "scope": "50 frozen first-observation full policy samplings;live projection pre-sync ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0005\\artifacts\\diagnosis_completed_20261026_102528.zip",
+        "archive_sha256": "f3086c200a75e0484fe0b70fee024d60f2c65ba1ba9b67bc8b0f661ab824e816",
+        "pre_projection_synchronization_fixed_repeatability": false,
+        "same_input_changed_projection_output_reproduced": false,
+        "retained_tensor_capture_limit": true,
+        "next_action": "Use a process-local A/B/A experiment that caches the full visual encoder outputs per camera for the same frozen observation (B only; no model changes), at least5 full samplings per arm; compare downstream valid7 repeatability and restore uncached A. Audit immediate-versus-retained tensor values at the cache boundary before interpreting localization. This is a diagnostic cache, not a deployment fix. If instability survives B, trace connector/expert/action projection; if it disappears, trace the live visual encoder upstream. Do not repeat this failed v_proj synchronization or same-parameter long training; any proposed fix needs paired complete500-step diagnostic evaluation."
+      },
+      {
+        "round": "round_0006",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\指标.json",
+        "scope": "50 full frozen first-observation samplings;per-camera full visual encoder cache ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0006\\artifacts\\diagnosis_completed_20261026_112528.zip",
+        "archive_sha256": "cd13ac26ccc8d2dde134719859ae5aa4b8cfe96cca226911a633ee45f54445a6",
+        "cached_visual_outputs_eliminated_action_variation": false,
+        "immediate_retained_boundary_values_equal": true,
+        "next_action": "With visual encoder outputs held fixed identically in all arms, do a process-local A/B/A of full prefix KV cache reuse (at least5 full samplings per arm), auditing prefix attention/position/embedding inputs, all cloned KV tensors, RNG and immediate-versus-retained values. B varies with fixed prefix KV: investigate suffix/expert/action projection; B repeats while live-prefix A varies: trace connector/prefix path. Preserve original forward and weights; this is localization only, not a deployment fix. Any fix requires paired complete500-step diagnostic evaluations; do not repeat same-parameter long training."
+      },
+      {
+        "round": "round_0007",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\指标.json",
+        "scope": "30 measured fixed-first-observation full samplings plus2 visual seeds;fixed-vision prefix-KV ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\artifacts\\diagnosis_completed_20261026_130148.zip",
+        "archive_sha256": "e5952fd881eafe2ec95a53a57ac584d46f1c70ab5d67e6c9d52353e460cb0b11",
+        "fixed_prefix_B_action_repeated_exactly_both_models": true,
+        "same_prefix_input_live_KV_varied_both_models": true,
+        "first_recorded_varying_KV_layer_zero_based": 3,
+        "next_action": "Hold observation, visual outputs, prefix embeddings, noise, and same-backend RNG fixed. Trace live prefix text layers0..3 with immediate/retained numeric snapshots of norm, q/k/v, attention, o_proj, residual and MLP to identify the first differing operation before/at layer3 KV. At least5 full samplings with matched before/after live controls; record actual input values, stride, offset and parameters without cloned-input substitution. Keep original sources/weights unchanged and account for instrumentation suppression. Do not repeat the cache experiment or same-parameter long training as a fix. Any proposed process-local correction must pass complete500-step paired diagnostic evaluations before success or promotion claims."
+      }
+    ],
+    "actual_updates_this_execution": 0,
+    "current_step": null,
+    "initial_step": 15500,
+    "target_step": 16000,
+    "training_pid": 3319387,
+    "current_job": "D:\\agent对话\\DCU\\新模型续训任务.json",
+    "last_observed_updates_this_round": 100,
+    "last_observed_step": 15600,
+    "last_observed_at": "2026-10-27T13:02:05+08:00",
+    "last_checked_at": "2026-10-27T15:33:57.686244+08:00"
+  },
+  "old": {
+    "latest_trained_step": 2500,
+    "source_checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\old_training\\checkpoints\\002300",
+    "adapter_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+    "local_continuation_started": true,
+    "validation_location": "server",
+    "latest_trained": {
+      "step": 2500,
+      "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\checkpoints\\002500\\pretrained_model",
+      "adapter_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+      "round": "dual_resume_20261027_1300",
+      "training_location": "local Windows CUDA",
+      "source_step": 2300,
+      "source_sha256": "1d25e5495d7710a39e06cfc06c8940b981a04e8d409e9d6439e03a1a1ed3f7ba",
+      "immediate_recovery_source_step": 2400,
+      "upload_status": "not_started_browser_blocked",
+      "validation_status": "not_started_browser_blocked",
+      "bundle": {
+        "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\candidate2500.zip",
+        "bytes": 168950560,
+        "sha256": "123b3decc00e05e0c8daabba21e4100278f4cbd10a4c6cfdb09de8b0d5d0756f"
+      },
+      "archived_report": "D:\\agent对话\\DCU\\轮次\\dual_resume_20261027_1300\\接管_20261027_151843_7c4bc7\\本轮报告.md"
+    },
+    "best_validated": {
+      "step": 1500,
+      "path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/dual_continue_20261025_04/old_training/checkpoints/001500/pretrained_model",
+      "adapter_sha256": "6a168afa4a0dde4a7a7ee740bd5cb6c953888fd71f4a58cd3dd74dbf29249fd2",
+      "scope": "Retained reference only, initial1/11 diagnostic; no promotion from two episodes while unchanged clean-head repeat differs",
+      "round": "round_0001",
+      "successes": {
+        "clean": 2,
+        "image": 2,
+        "image2": 0
+      },
+      "episodes_per_scenario": 2,
+      "promoted": false,
+      "last_diagnostic_observation": {
+        "round": "round_0002",
+        "results": {
+          "clean": [
+            true,
+            true
+          ],
+          "image": [
+            true,
+            false
+          ],
+          "image2": [
+            true,
+            false
+          ]
+        },
+        "scope": "initial1/11 already used; original reference retained without automatic promotion"
+      }
+    },
+    "status": "awaiting_server_access",
+    "phase": "awaiting_server_upload",
+    "pid": null,
+    "lock": "D:\\project\\DCU\\automation\\dcu_hourly\\.local_old_model_task.lock",
+    "actual_updates_completed": 200,
+    "error": null,
+    "local_training_state": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\state.json",
+    "upload_status": "not_started_browser_blocked",
+    "validation_status": "not_started_browser_blocked",
+    "next_action": "恢复Edge CDP，核新模型实际状态与共享锁；仅上传2500候选，核SHA后按source2300/candidate2500排队验证；不得新开老候选。",
+    "prior_attempts": [
+      {
+        "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0001\\old_training\\state.json",
+        "updates": 0,
+        "issue": "preflight newline assertion"
+      },
+      {
+        "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0001\\old_training_attempt2\\state.json",
+        "updates": 0,
+        "issue": "GPU to CPU base load copy bottleneck; source unchanged"
+      }
+    ],
+    "server_validation_pid": null,
+    "training_status": "completed",
+    "server_validation_phase": "not_started_browser_blocked",
+    "server_validation_error": "blocked_edge_cdp_authorization_connection_timeout",
+    "baseline_results": {
+      "clean": [
+        true,
+        true
+      ],
+      "image": [
+        true,
+        true
+      ],
+      "image2": [
+        false,
+        false
+      ]
+    },
+    "server_lock": "/public/home/xdzs2026_b0154/dcu_workspace/.dcu_model_task.lock",
+    "server_inference_pid": null,
+    "server_model_lock": {
+      "path": "/public/home/xdzs2026_b0154/dcu_workspace/.dcu_model_task.lock",
+      "held": null,
+      "checked_at": null,
+      "reason": "CDP unavailable"
+    },
+    "local_lock_held": false,
+    "local_training_process_finished": true,
+    "validation_partial": null,
+    "source_step": 2300,
+    "source_adapter_sha256": "1d25e5495d7710a39e06cfc06c8940b981a04e8d409e9d6439e03a1a1ed3f7ba",
+    "latest_trained_adapter_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+    "training_pid": null,
+    "server_validation_process_alive": null,
+    "server_inference_process_alive": null,
+    "validation_results": null,
+    "best_validated_note": "保留1500参考；2300候选5/6与前轮2100相同，同权重2100腕2/2变0/2，有重复性及小样本限制，未晋级。",
+    "resume_audit": {
+      "optimizer_parameter_names_identical": true,
+      "optimizer_tensors_verified": 702,
+      "optimizer_steps": 2400,
+      "cpu_rng_restored": true,
+      "pcg64_restored": true,
+      "device_rng_restored": true,
+      "cuda_seed": null,
+      "source_rng_device_lengths": [
+        16
+      ]
+    },
+    "actual_updates_this_round": 200,
+    "training_status_this_round": "completed",
+    "latest_diagnosis": {
+      "round": "round_0007",
+      "status": "completed",
+      "report": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\本轮报告.md",
+      "metrics": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\指标.json",
+      "scope": "30 measured fixed-first-observation full samplings plus2 visual seeds;fixed-vision prefix-KV ABA;no complete episode or weight update",
+      "weight_updates": 0,
+      "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\artifacts\\diagnosis_completed_20261026_130148.zip",
+      "archive_sha256": "e5952fd881eafe2ec95a53a57ac584d46f1c70ab5d67e6c9d52353e460cb0b11",
+      "fixed_prefix_B_action_repeated_exactly_both_models": true,
+      "same_prefix_input_live_KV_varied_both_models": true,
+      "first_recorded_varying_KV_layer_zero_based": 3,
+      "next_action": "Hold observation, visual outputs, prefix embeddings, noise, and same-backend RNG fixed. Trace live prefix text layers0..3 with immediate/retained numeric snapshots of norm, q/k/v, attention, o_proj, residual and MLP to identify the first differing operation before/at layer3 KV. At least5 full samplings with matched before/after live controls; record actual input values, stride, offset and parameters without cloned-input substitution. Keep original sources/weights unchanged and account for instrumentation suppression. Do not repeat the cache experiment or same-parameter long training as a fix. Any proposed process-local correction must pass complete500-step paired diagnostic evaluations before success or promotion claims."
+    },
+    "diagnostic_controller_pid": 3305643,
+    "diagnostic_process_alive": false,
+    "diagnosis_status": "completed",
+    "diagnosis_state_path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\downloads\\prefix_kv\\old_clean\\state.json",
+    "local_training_active": false,
+    "diagnosis_history": [
+      {
+        "round": "round_0003",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0003_20261026_052528\\本轮报告.md",
+        "scope": "18 frozen first-observation samples, no closed-loop episode or weight update",
+        "weight_updates": 0,
+        "sdpa_math_repeatability_fixed": false,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0003\\artifacts\\diagnosis_completed_20261026_082528.zip",
+        "archive_sha256": "93b3b50d7751aea4cfcb482d4db78d53997dcba1ff6ed232f16652954c47abc6",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0003_20261026_052528\\指标.json",
+        "next_action": "Freeze identical observation/noise and locate the first differing module output across vision residual/MLP, connector, eager expert and action projection; only then design one process-local deterministic-operation comparison. Do not repeat same-parameter long training."
+      },
+      {
+        "round": "round_0004",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0004_20261026_092528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0004_20261026_092528\\指标.json",
+        "scope": "36 frozen first-observation policy samples;105 isolated module replays;no closed-loop episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0004\\artifacts\\diagnosis_completed_20261026_092528.zip",
+        "archive_sha256": "0b109d7824dfad8f350d84af5de2d3cf64bcc64b5c37fccb9bb5e0ed945a2873",
+        "first_new_numeric_divergence": "vision_model.encoder.layers.10.self_attn.v_proj",
+        "old_numeric_instrumented_repeatability_does_not_establish_fix": true,
+        "next_action": "Freeze the live vision layer10 v_proj input, capture stride/storage_offset/alignment plus input/weight/bias values, and run a process-local A/B/A comparison of synchronization immediately before that projection (at least 5 complete samplings per arm, no cloned-input substitution). Require whole-policy valid7 repeatability and paired complete500-step diagnostic evaluation before claiming a fix or resuming same-parameter long training."
+      },
+      {
+        "round": "round_0005",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0005_20261026_102528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0005_20261026_102528\\指标.json",
+        "scope": "50 frozen first-observation full policy samplings;live projection pre-sync ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0005\\artifacts\\diagnosis_completed_20261026_102528.zip",
+        "archive_sha256": "f3086c200a75e0484fe0b70fee024d60f2c65ba1ba9b67bc8b0f661ab824e816",
+        "pre_projection_synchronization_fixed_repeatability": false,
+        "same_input_changed_projection_output_reproduced": false,
+        "retained_tensor_capture_limit": true,
+        "next_action": "Use a process-local A/B/A experiment that caches the full visual encoder outputs per camera for the same frozen observation (B only; no model changes), at least5 full samplings per arm; compare downstream valid7 repeatability and restore uncached A. Audit immediate-versus-retained tensor values at the cache boundary before interpreting localization. This is a diagnostic cache, not a deployment fix. If instability survives B, trace connector/expert/action projection; if it disappears, trace the live visual encoder upstream. Do not repeat this failed v_proj synchronization or same-parameter long training; any proposed fix needs paired complete500-step diagnostic evaluation."
+      },
+      {
+        "round": "round_0006",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\指标.json",
+        "scope": "50 full frozen first-observation samplings;per-camera full visual encoder cache ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0006\\artifacts\\diagnosis_completed_20261026_112528.zip",
+        "archive_sha256": "cd13ac26ccc8d2dde134719859ae5aa4b8cfe96cca226911a633ee45f54445a6",
+        "cached_visual_outputs_eliminated_action_variation": false,
+        "immediate_retained_boundary_values_equal": true,
+        "next_action": "With visual encoder outputs held fixed identically in all arms, do a process-local A/B/A of full prefix KV cache reuse (at least5 full samplings per arm), auditing prefix attention/position/embedding inputs, all cloned KV tensors, RNG and immediate-versus-retained values. B varies with fixed prefix KV: investigate suffix/expert/action projection; B repeats while live-prefix A varies: trace connector/prefix path. Preserve original forward and weights; this is localization only, not a deployment fix. Any fix requires paired complete500-step diagnostic evaluations; do not repeat same-parameter long training."
+      },
+      {
+        "round": "round_0007",
+        "status": "completed",
+        "report": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\本轮报告.md",
+        "metrics": "D:\\agent对话\\DCU\\轮次\\round_0007_20261026_130148\\指标.json",
+        "scope": "30 measured fixed-first-observation full samplings plus2 visual seeds;fixed-vision prefix-KV ABA;no complete episode or weight update",
+        "weight_updates": 0,
+        "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0007\\artifacts\\diagnosis_completed_20261026_130148.zip",
+        "archive_sha256": "e5952fd881eafe2ec95a53a57ac584d46f1c70ab5d67e6c9d52353e460cb0b11",
+        "fixed_prefix_B_action_repeated_exactly_both_models": true,
+        "same_prefix_input_live_KV_varied_both_models": true,
+        "first_recorded_varying_KV_layer_zero_based": 3,
+        "next_action": "Hold observation, visual outputs, prefix embeddings, noise, and same-backend RNG fixed. Trace live prefix text layers0..3 with immediate/retained numeric snapshots of norm, q/k/v, attention, o_proj, residual and MLP to identify the first differing operation before/at layer3 KV. At least5 full samplings with matched before/after live controls; record actual input values, stride, offset and parameters without cloned-input substitution. Keep original sources/weights unchanged and account for instrumentation suppression. Do not repeat the cache experiment or same-parameter long training as a fix. Any proposed process-local correction must pass complete500-step paired diagnostic evaluations before success or promotion claims."
+      }
+    ],
+    "lock_held": false,
+    "diagnostic_pid": 3306569,
+    "controller_process_alive": false,
+    "controller_pid": null,
+    "server_state_path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/dual_resume_20261027_1300/legacy_state.json",
+    "server_stdout": null,
+    "latest_server_snapshot": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\archive_followup_20261027_122528\\serveraudit_data.json",
+    "validation_results_previous": {
+      "source1900": {
+        "clean": [
+          true,
+          true
+        ],
+        "image": [
+          true,
+          true
+        ],
+        "image2": [
+          false,
+          false
+        ]
+      },
+      "candidate2100": {
+        "clean": [
+          true,
+          true
+        ],
+        "image": [
+          false,
+          true
+        ],
+        "image2": [
+          true,
+          true
+        ]
+      }
+    },
+    "validation_finished_at": null,
+    "validation_source_step": 2300,
+    "validation_candidate_step": 2500,
+    "validation_report": null,
+    "training_last_pid": 9432,
+    "training_launcher_last_pid": 58820,
+    "actual_updates_this_execution": 100,
+    "server_validation_last_pid": 3313948,
+    "server_validation_controller_state": "Z_zombie_no_active_work",
+    "training_state": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\state.json",
+    "target_step": 2500,
+    "validation_started_at": null,
+    "controller_last_pid": 3313948,
+    "last_checked_at": "2026-10-27T15:33:57.686244+08:00",
+    "current_step": 2500,
+    "initial_step": 2300,
+    "training_location": "local Windows CUDA",
+    "current_job": "D:\\agent对话\\DCU\\老模型续训任务.json",
+    "last_completed_validation": {
+      "step": 2300,
+      "results": {
+        "clean": "2/2",
+        "image": "1/2",
+        "image2": "2/2"
+      }
+    },
+    "previous_validation_state": {
+      "validation_results": {
+        "source2100": {
+          "clean": [
+            true,
+            true
+          ],
+          "image": [
+            false,
+            true
+          ],
+          "image2": [
+            false,
+            false
+          ]
+        },
+        "candidate2300": {
+          "clean": [
+            true,
+            true
+          ],
+          "image": [
+            false,
+            true
+          ],
+          "image2": [
+            true,
+            true
+          ]
+        }
+      },
+      "validation_source_step": 2100,
+      "validation_candidate_step": 2300,
+      "validation_started_at": "2026-10-26T19:39:37.553858+08:00",
+      "validation_finished_at": "2026-10-26T19:56:13.335725+08:00",
+      "validation_report": "D:\\agent对话\\DCU\\轮次\\round_0009_20261026_192528\\本轮报告.md",
+      "server_stdout": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0009/legacy_controller.log",
+      "server_validation_pid": null,
+      "server_validation_phase": "completed_archived"
+    },
+    "previous_latest_trained": {
+      "step": 2300,
+      "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\old_training\\checkpoints\\002300\\pretrained_model",
+      "adapter_sha256": "1d25e5495d7710a39e06cfc06c8940b981a04e8d409e9d6439e03a1a1ed3f7ba",
+      "round": "round_0009",
+      "training_location": "local Windows CUDA",
+      "source_step": 2100,
+      "source_sha256": "7b3f9eaf135dd21f22d887bd25bedb7940ca57299826889a8527857aea50c9bd",
+      "upload_status": "verified",
+      "validation_status": "completed",
+      "archived_report": "D:\\agent对话\\DCU\\轮次\\round_0009_20261026_192528\\本轮报告.md",
+      "server_path": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0009/old_candidate2300/pretrained_model",
+      "validation_scope": "初态1/11 clean2/2,image1/2,image2 2/2；诊断小样本，未晋级",
+      "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\followup_20261026_202528\\artifacts\\old_validation_completed_20261026_192528.zip",
+      "archive_sha256": "9339f6cfa27d1802c5ef55fbc258a3dc9376f8baeef10fb8d4e3935f65264c89"
+    },
+    "followup_report": "D:\\agent对话\\DCU\\轮次\\dual_resume_20261027_1300\\接管_20261027_151843_7c4bc7\\本轮报告.md",
+    "previous_upload_transfer": {
+      "name": "candidate2300.zip",
+      "sha256": "9a92803ec2bbd4b5bd259a164ca5b35ae3793a8ccf011c57fc4f99e7a0e14fe4",
+      "total_bytes": 168950571,
+      "confirmed_bytes": 168950571,
+      "complete": true,
+      "remote_file": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0009/uploads/candidate2300.zip"
+    },
+    "upload_transfer": {
+      "status": "not_started",
+      "bundle": {
+        "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\old_training\\candidate2500.zip",
+        "bytes": 168950560,
+        "sha256": "123b3decc00e05e0c8daabba21e4100278f4cbd10a4c6cfdb09de8b0d5d0756f"
+      },
+      "confirmed_bytes": 0,
+      "complete": false
+    },
+    "recovery_audit": {
+      "checked_at": "2026-10-27T15:23:16.891458+08:00",
+      "original_processes": [
+        {
+          "pid": 46704,
+          "active": false,
+          "open_process_error": 87
+        },
+        {
+          "pid": 8608,
+          "active": false,
+          "open_process_error": 87
+        }
+      ],
+      "local_lock_free": true,
+      "disk_free_gib": 66.98868560791016,
+      "ac_power": 1,
+      "interrupted_job_initial_step": 2300,
+      "last_recorded_step": 2480,
+      "last_durable_step": 2400,
+      "source_checkpoint": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\old_training\\checkpoints\\002400",
+      "remaining_durable_updates": 100,
+      "interrupted_after_last_checkpoint_updates_at_least": 80,
+      "interruption_cause": "unknown",
+      "script_sha256": "4ff8e872c8ddff07b9ef7d6a81d0ac93478865453c4f61caf1e49069f5017e0e"
+    },
+    "fixed_batch_audit": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_audit_v2.json"
+  },
+  "active_round": "dual_resume_20261027_1300",
+  "updated_at": "2026-10-27T15:33:57.686244+08:00",
+  "control_session_cleanup": {
+    "execution_id": "20261027_122528_10cec3",
+    "evidence": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\archive_followup_20261027_122528\\cleanup.json",
+    "kernels": [
+      {
+        "id": "ea86c174-eedc-453e-915c-bca247179d45",
+        "status": 204,
+        "deleted": true,
+        "idle_verified": true,
+        "no_notebook_attached": true
+      }
+    ],
+    "notebook": {
+      "status": 200,
+      "type": "notebook",
+      "cells": 3
+    },
+    "model_process_terminated": false,
+    "own_target_closed": "B4CF332C85AF86AFE7E0A62C6B2CC6DA",
+    "close_response": {
+      "success": true
+    }
+  },
+  "last_completed_round": "round_0009",
+  "last_completed_round_details": {
+    "id": "round_0009",
+    "report_dir": "D:\\agent对话\\DCU\\轮次\\round_0009_20261026_192528",
+    "output_dir": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009",
+    "weight_updates": {
+      "new": 0,
+      "old": 200
+    },
+    "closed_loop_episodes": 12,
+    "completed_at": "2026-10-27T12:33:33.330957+08:00"
+  },
+  "execution_history_ids": [
+    "20261026_022528_c8dae2",
+    "20261026_032528_3dd407",
+    "20261026_042528_51eccc",
+    "20261026_052528_a4c62d",
+    "20261026_082528_ae4727",
+    "20261026_092528_f42b87",
+    "20261026_102528_7acb25",
+    "20261026_112528_8a41eb",
+    "20261026_130148_880b77",
+    "20261027_122528_10cec3"
+  ],
+  "history_note": "First preparation began earlier; preserved initial report and all scheduler logs contain the full execution chain.",
+  "server_latest_probe": {
+    "checked_at": "2026-10-27T12:33:33.330957+08:00",
+    "lock_held": false,
+    "holders": [],
+    "model_processes_active": false,
+    "evidence": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\archive_followup_20261027_122528\\serveraudit_data.json"
+  },
+  "repeatability_audit": {
+    "status": "completed",
+    "round": "round_0002",
+    "comparison": {
+      "scope": "Two separate processes with identical normal and fault head, passive hooks, initial1/11, seed42. Hook hashing adds synchronization but does not alter values; mechanism not isolated.",
+      "runs": [
+        {
+          "clean": [
+            true,
+            true
+          ]
+        },
+        {
+          "clean": [
+            true,
+            true
+          ]
+        }
+      ],
+      "episodes": [
+        {
+          "initial_state_id": 1,
+          "chunks": [
+            27,
+            27
+          ],
+          "initial_snapshots_equal": true,
+          "first_chunk_inputs_and_noise_equal": true,
+          "first_chunk_output_bitwise_equal": true,
+          "first_chunk_max_abs_valid7": 0.0,
+          "first_input_or_noise_difference_chunk": 2,
+          "first_output_difference_chunk": 1,
+          "max_output_difference_when_inputs_equal": 0.017952919006347656,
+          "equal_input_chunks": 2,
+          "first_valid7_output_difference_chunk": 1
+        },
+        {
+          "initial_state_id": 11,
+          "chunks": [
+            30,
+            29
+          ],
+          "initial_snapshots_equal": true,
+          "first_chunk_inputs_and_noise_equal": true,
+          "first_chunk_output_bitwise_equal": false,
+          "first_chunk_max_abs_valid7": 0.008586466312408447,
+          "first_input_or_noise_difference_chunk": 1,
+          "first_output_difference_chunk": 0,
+          "max_output_difference_when_inputs_equal": 0.008586466312408447,
+          "equal_input_chunks": 1,
+          "first_valid7_output_difference_chunk": 0
+        }
+      ]
+    },
+    "path": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0002\\clean_repeat_comparison.json"
+  },
+  "current_execution_id": "20261027_122528_10cec3",
+  "repeatability_audit_latest": {
+    "round": "round_0006",
+    "status": "completed",
+    "report": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\本轮报告.md",
+    "metrics": "D:\\agent对话\\DCU\\轮次\\round_0006_20261026_112528\\指标.json",
+    "scope": "50 full frozen first-observation samplings;per-camera full visual encoder cache ABA;no complete episode or weight update",
+    "weight_updates": 0,
+    "artifact_archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0006\\artifacts\\diagnosis_completed_20261026_112528.zip",
+    "archive_sha256": "cd13ac26ccc8d2dde134719859ae5aa4b8cfe96cca226911a633ee45f54445a6",
+    "cached_visual_outputs_eliminated_action_variation": false,
+    "immediate_retained_boundary_values_equal": true,
+    "next_action": "With visual encoder outputs held fixed identically in all arms, do a process-local A/B/A of full prefix KV cache reuse (at least5 full samplings per arm), auditing prefix attention/position/embedding inputs, all cloned KV tensors, RNG and immediate-versus-retained values. B varies with fixed prefix KV: investigate suffix/expert/action projection; B repeats while live-prefix A varies: trace connector/prefix path. Preserve original forward and weights; this is localization only, not a deployment fix. Any fix requires paired complete500-step diagnostic evaluations; do not repeat same-parameter long training."
+  },
+  "diagnostic_controller_pid": 3305643,
+  "diagnostic_controller_stdout": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0007/controller.log",
+  "diagnostic_controller_state": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0007/controller_state.json",
+  "diagnostic_initial_controller": {
+    "diagnostic_controller_pid": 3296389,
+    "diagnostic_controller_stdout": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0004/controller.log",
+    "diagnostic_controller_state": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0004/controller_state.json"
+  },
+  "diagnostic_numeric_attempt": {
+    "launch": {
+      "pid": 3298480,
+      "stdout": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0004/controller_numeric.log",
+      "state": "/public/home/xdzs2026_b0154/smolvla_start/document_runs/hourly_dual_20261026/round_0004/controller_numeric_state.json"
+    },
+    "status": "failed_after_old_complete",
+    "failed_branch": "new_repaired",
+    "failed_phase": "pre_model_output_directory_guard",
+    "error": "Existing phase1 capture directory rejected; evidence preserved; new-only retry in fresh directory"
+  },
+  "diagnostic_controller_process_alive": false,
+  "weight_updates_this_round": {
+    "new": 100,
+    "old": 90
+  },
+  "last_resource_check": {
+    "checked_at": "2026-10-27T12:33:33.330957+08:00",
+    "server_model_lock_held": false,
+    "local_model_lock_held": false,
+    "server_free_bytes": 463154970624,
+    "local_free_bytes": 72271294464,
+    "legacy_controller": {
+      "exists": true,
+      "state": "State:\tZ (zombie)"
+    },
+    "server_gpu": "\n================================= System Management Interface ==================================\n================================================================================================\nHCU[0]\t\t: HCU use (%): 0.0\n================================================================================================\n================================================================================================\nHCU[0]\t\t: vram Total Memory (MiB): 65520\nHCU[0]\t\t: vram Total Used Memory (MiB): 2\n================================================================================================\n======================================== End of SMI Log ========================================\n\n",
+    "local_gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 1764 MiB, 10 %\n"
+  },
+  "actual_updates_this_execution": {
+    "new": 100,
+    "old": 90
+  },
+  "actual_closed_loop_episodes_this_execution": 0,
+  "last_archival": {
+    "round": "round_0009",
+    "execution_id": "20261027_122528_10cec3",
+    "report": "D:\\agent对话\\DCU\\轮次\\round_0009_20261026_192528\\本轮报告.md",
+    "archive": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\round_0009\\followup_20261026_202528\\artifacts\\old_validation_completed_20261026_192528.zip",
+    "archive_sha256": "9339f6cfa27d1802c5ef55fbc258a3dc9376f8baeef10fb8d4e3935f65264c89",
+    "completed_at": "2026-10-27T12:33:33.330957+08:00"
+  },
+  "last_checked_at": "2026-10-27T13:02:08.532258+08:00",
+  "closed_loop_episodes_this_round": 12,
+  "next_action": "接管本轮两条续训任务，读取真实状态，不重复启动。新模型完成500更新后控制器自动配对验证15500/16000初态6/7。老模型完成200更新后核验2500完整检查点和SHA，上传服务器配对source2300/candidate2500；共用服务器原模型锁排队。",
+  "latest_execution_id": "20261027_151843_7c4bc7",
+  "latest_followup_report": "D:\\agent对话\\DCU\\轮次\\dual_resume_20261027_1300\\接管_20261027_151843_7c4bc7\\本轮报告.md"
+}

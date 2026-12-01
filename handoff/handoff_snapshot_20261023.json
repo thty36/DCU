@@ -1,0 +1,174 @@
+{
+  "checked_at_utc": "2026-10-22T16:08:23.127722+00:00",
+  "workspace": "D:\\project\\DCU",
+  "live_observations": {
+    "docker_daemon_reachable": false,
+    "docker_error": "dockerDesktopLinuxEngine named pipe not found",
+    "active_training_processes_detected": 0,
+    "prior_session87722_available": false,
+    "vhdx_exists": true,
+    "container_running": null
+  },
+  "image_record": {
+    "Reference": "appstore.scnet.cn:5000/aihub/dcu/xdzs2026_b0127/smolvla_hdu:2.9.0-ubuntu22.04-dtk26.04-py3.11-devel",
+    "Id": "sha256:983774ba95ed0a302eb384f4fdf9dcabb9cc6273fb51ac93b7395f066ac0f875",
+    "RepoDigests": [
+      "appstore.scnet.cn:5000/aihub/dcu/xdzs2026_b0127/smolvla_hdu@sha256:983774ba95ed0a302eb384f4fdf9dcabb9cc6273fb51ac93b7395f066ac0f875"
+    ],
+    "Os": "linux",
+    "Architecture": "amd64",
+    "SizeGB": 32.37
+  },
+  "historical_container_record": {
+    "Name": "dcu-smolvla",
+    "Id": "e27f08629261f3742bdbc4504f5d5a716c0d07e611ad5757d8d9070c0566be21",
+    "ImageReference": "appstore.scnet.cn:5000/aihub/dcu/xdzs2026_b0127/smolvla_hdu:2.9.0-ubuntu22.04-dtk26.04-py3.11-devel",
+    "WorkingDir": "/workspace/DCU",
+    "ShmSizeBytes": 8589934592,
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "D:\\project\\DCU",
+        "Destination": "/workspace/DCU",
+        "RW": true
+      }
+    ]
+  },
+  "historical_container_environment": {
+    "checked_at_utc": "2026-10-21T12:57:49.501361+00:00",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "architecture": "x86_64",
+    "python": "3.11.9 (main, Apr  5 2026, 19:32:29) [GCC 11.4.0]",
+    "executable": "/root/smolvla/venv/bin/python",
+    "working_directory": "/workspace/DCU",
+    "packages": {
+      "torch": "2.9.0+das.opt1.dtk2604",
+      "torchvision": "0.24.0",
+      "torch_dtu": null,
+      "lerobot": "0.4.4",
+      "transformers": "4.57.6",
+      "peft": null,
+      "mujoco": null,
+      "robosuite": null,
+      "libero": null,
+      "hf-libero": null
+    },
+    "device_paths": {
+      "/dev/kfd": false,
+      "/dev/dri": false,
+      "/dev/dxg": false
+    },
+    "project_paths": {
+      "README.md": true,
+      "scripts": true,
+      "models/smolvla_base": true
+    },
+    "dataset": {
+      "root": "/datasets/libero",
+      "metadata_readable": true,
+      "total_episodes": 1693,
+      "total_frames": 273465
+    },
+    "torch": {
+      "version": "2.9.0",
+      "hip_version": "6.3.26093",
+      "cuda_version": null,
+      "accelerator_available": false,
+      "device_count": 0,
+      "cpu_matmul_sum": 8.0,
+      "device_names": []
+    }
+  },
+  "host_environment_reference": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "lerobot": "0.6.1",
+      "peft": "0.21.2",
+      "transformers": "5.5.4",
+      "safetensors": "0.8.0",
+      "mujoco": "3.8.1",
+      "hf-libero": "0.1.4",
+      "robosuite": "1.4.0",
+      "av": "15.1.0",
+      "numpy": "2.2.6"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "evaluation_precision": "float32"
+  },
+  "normal_model": {
+    "path": "exports/clean80_20261022",
+    "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "clean_successes": 16,
+    "episodes": 20,
+    "training_updates": 11000,
+    "chunk_size": 10,
+    "n_action_steps": 10,
+    "num_inference_steps": 1
+  },
+  "full_baseline": {
+    "report": "D:\\project\\DCU\\outputs\\fault_robustness_20261022\\baseline_eval.json",
+    "checkpoint": "D:\\project\\DCU\\exports\\clean80_20261022",
+    "counts": {
+      "clean": 16,
+      "image": 0,
+      "image2": 4
+    },
+    "by_fault_mode": {
+      "clean": {
+        "normal": {
+          "successes": 16,
+          "episodes": 20
+        }
+      },
+      "image": {
+        "freeze": {
+          "successes": 0,
+          "episodes": 10
+        },
+        "zero": {
+          "successes": 0,
+          "episodes": 10
+        }
+      },
+      "image2": {
+        "freeze": {
+          "successes": 0,
+          "episodes": 10
+        },
+        "zero": {
+          "successes": 4,
+          "episodes": 10
+        }
+      }
+    },
+    "score": 38.0,
+    "fault_successes": 4,
+    "fault_episodes": 40,
+    "fault_average": 0.1,
+    "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "chunk_size": 10,
+    "n_action_steps": 10,
+    "num_inference_steps": 1
+  },
+  "interrupted_experiment": {
+    "checked_at_utc": "2026-10-22T16:08:23.127722+00:00",
+    "last_observed_step": 451,
+    "planned_steps": 1000,
+    "checkpoints_found": [],
+    "reason": "Training process is absent and prior tool session87722 is unknown; old running markers are stale.",
+    "termination_cause": "Not established. A Windows system-resource error1450 was observed earlier.",
+    "next_action": "Start a fresh matched experiment from clean80 after checking resources; do not claim this trial completed."
+  },
+  "tests_passed": {
+    "test_fault_training": 4,
+    "test_fault_results": 4,
+    "test_matched_pilot": 1,
+    "test_camera_health": 5,
+    "real_data_augmentation_checks": 8
+  },
+  "camera_health_status": "Implemented and CPU-unit-tested only; not integrated into evaluator or benchmarked.",
+  "handoff_note": "User requested documentation for manual forwarding. No agent or external recipient was messaged; no new training was started for the handoff."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "archive_CRC_per_file_SHA_and_transfer_verification_passed",
+  "runtime_verified_files": 43,
+  "transfer_verified_files": 6,
+  "python311_syntax_checked": true,
+  "weights_sha256": {
+    "clean": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "fault": "ffe350536614620343390975a5dd696cd2c3b3b9794db82b9ca6611428deca6e"
+  },
+  "weights_modified": false,
+  "competition_upload_performed": false,
+  "linux_staging_on_competition_account_performed": false,
+  "verify_only_stdout": "{\"transfer_files_verified\": 6, \"classification\": \"runnable_reference_baseline_not_final_qualified_model\", \"competition_account_identity_verified_by_file_check\": false}\n",
+  "manifest_sha256": "e9065128cb55a1c54cbc1854fce00d5c57601add50e2b94c07576f31386ae8fd",
+  "document_refresh_verified": true,
+  "previous_manifest_sha256": "1fc301387d198cebfc44b7308def1c8b84e67929e1451e15acb1f9832ab4ffe1"
+}

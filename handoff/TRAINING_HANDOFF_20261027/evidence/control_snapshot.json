@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "new_updates_per_arm_first_round": 500,
+  "new_updates_per_round": 500,
+  "old_optimizer_updates_per_round": 200,
+  "new_batch_size": 8,
+  "local_old_microbatch": 1,
+  "local_old_gradient_accumulation": 8,
+  "new_learning_rate": 1e-05,
+  "old_learning_rate": 1e-06,
+  "timezone": "Asia/Shanghai",
+  "notes": "Frequency is managed by the registered hourly Windows task. Preserve stable checkpoints.",
+  "old_training_enabled": true,
+  "old_training_independent_of_server_diagnosis": true,
+  "active_old_job_request": "D:\\agent对话\\DCU\\老模型续训任务.json",
+  "latest_user_instruction": "用户最新授权（本聊天“继续训练”，2026-10-27接续落实）：服务器新模型从修正15500有限续训500步至16000；本机老模型从已验证2300有限续训200步至2500，然后上传服务器配对验证。两端各自持锁，可并行；服务器新训练和老验证共享原锁排队。此前推理重复性诊断继续保留证据，但不再作为这轮有限新训练的前置阻塞。禁止重复启动该轮，先接管新模型续训任务.json、老模型续训任务.json指向的实际状态。新模型继续安装已经验证的进程内有效7维损失修复，保留原始文件及所有来源权重。旧候选未完成验证前不开下一个老候选，latest_trained和best_validated分开。",
+  "new_training_enabled": true,
+  "new_training_independent_of_diagnosis": true,
+  "active_new_job_request": "D:\\agent对话\\DCU\\新模型续训任务.json"
+}

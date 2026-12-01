@@ -1,0 +1,90 @@
+{
+  "clean": [
+    {
+      "key": "normal_000",
+      "max_normalized_abs_difference": 0.026473846286535263,
+      "mean_normalized_abs_difference": 0.007458357140421867,
+      "max_physical_abs_difference": 0.006559677422046661
+    },
+    {
+      "key": "normal_050",
+      "max_normalized_abs_difference": 0.02319502830505371,
+      "mean_normalized_abs_difference": 0.0049519925378263,
+      "max_physical_abs_difference": 0.0030896076932549477
+    },
+    {
+      "key": "normal_100",
+      "max_normalized_abs_difference": 0.024685382843017578,
+      "mean_normalized_abs_difference": 0.0065442644990980625,
+      "max_physical_abs_difference": 0.0033019226975739002
+    },
+    {
+      "key": "normal_150",
+      "max_normalized_abs_difference": 0.04998338222503662,
+      "mean_normalized_abs_difference": 0.012695491313934326,
+      "max_physical_abs_difference": 0.01370225753635168
+    },
+    {
+      "key": "normal_200",
+      "max_normalized_abs_difference": 0.11055460572242737,
+      "mean_normalized_abs_difference": 0.032104816287755966,
+      "max_physical_abs_difference": 0.04916679486632347
+    }
+  ],
+  "fault": [
+    {
+      "key": "normal_000",
+      "max_normalized_abs_difference": 0.023427724838256836,
+      "mean_normalized_abs_difference": 0.008044760674238205,
+      "max_physical_abs_difference": 0.013781284913420677
+    },
+    {
+      "key": "normal_050",
+      "max_normalized_abs_difference": 0.044263362884521484,
+      "mean_normalized_abs_difference": 0.012513288296759129,
+      "max_physical_abs_difference": 0.012377837672829628
+    },
+    {
+      "key": "normal_100",
+      "max_normalized_abs_difference": 0.03778499364852905,
+      "mean_normalized_abs_difference": 0.008384497836232185,
+      "max_physical_abs_difference": 0.037738408893346786
+    },
+    {
+      "key": "normal_150",
+      "max_normalized_abs_difference": 0.061836957931518555,
+      "mean_normalized_abs_difference": 0.01952229253947735,
+      "max_physical_abs_difference": 0.014292691834270954
+    },
+    {
+      "key": "normal_200",
+      "max_normalized_abs_difference": 0.10150405764579773,
+      "mean_normalized_abs_difference": 0.04285033419728279,
+      "max_physical_abs_difference": 0.040206532925367355
+    },
+    {
+      "key": "main_zero_100",
+      "max_normalized_abs_difference": 0.0451318621635437,
+      "mean_normalized_abs_difference": 0.012085270136594772,
+      "max_physical_abs_difference": 0.030667180195450783
+    },
+    {
+      "key": "main_freeze_100",
+      "max_normalized_abs_difference": 0.03630352020263672,
+      "mean_normalized_abs_difference": 0.010421615093946457,
+      "max_physical_abs_difference": 0.014181513339281082
+    },
+    {
+      "key": "wrist_zero_100",
+      "max_normalized_abs_difference": 0.042550235986709595,
+      "mean_normalized_abs_difference": 0.012600903399288654,
+      "max_physical_abs_difference": 0.021084269508719444
+    },
+    {
+      "key": "wrist_freeze_100",
+      "max_normalized_abs_difference": 0.0367434024810791,
+      "mean_normalized_abs_difference": 0.01163097657263279,
+      "max_physical_abs_difference": 0.02606857568025589
+    }
+  ]
+}

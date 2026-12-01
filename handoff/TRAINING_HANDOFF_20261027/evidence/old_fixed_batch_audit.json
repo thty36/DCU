@@ -1,0 +1,244 @@
+{
+  "status": "completed",
+  "training_location": "local Windows CUDA",
+  "weight_updates": 0,
+  "optimizer_created": false,
+  "scope": "diagnostic fixed training batch, fault head only; clean deployment still uses unchanged normal head",
+  "indices": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    324,
+    339,
+    344
+  ],
+  "horizon": 10,
+  "effective_batch": 8,
+  "microbatch": 1,
+  "action_dim": 7,
+  "network_action_dim": 32,
+  "noise_sha256": "2a1e9c8ef4cabbc2b3f88c96fe45790995db06b135eaa7f7fc6bf919a8272e3a",
+  "time_sha256": "0f2d18305fcff7a09bc348861ec71329f8ba34491ce54a40735b69ba68a22ff1",
+  "source_sha256": "1d25e5495d7710a39e06cfc06c8940b981a04e8d409e9d6439e03a1a1ed3f7ba",
+  "candidate_sha256": "2769786a1aa245d011b09a933122da8b2f55e636a023aa494766d37786a84e6b",
+  "arms": {
+    "source2300": {
+      "adapter_load": {
+        "adapter_name": "default",
+        "tensors_verified": 234,
+        "max_error": 0.0
+      },
+      "scenes": {
+        "clean_inputs": {
+          "valid7_global_loss": 0.18682829880244928,
+          "native_valid7_loss": 0.1868283011352838,
+          "raw32_unmasked_loss": 0.45041271278248923,
+          "valid7_unmasked_loss": 0.16904488982614144,
+          "unused25_unmasked_loss": 0.5291957032102667,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.30520304029581513,
+            0.14734766463554289,
+            0.15142302488991627,
+            0.2574217553383787,
+            0.2943770751902667,
+            0.1414716223923428,
+            0.010553908874882511
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_clean_inputs.npy",
+          "raw_loss_array_sha256": "32a4ba676edebeb056576bad7d6ae5904791ed4982c70521ff930a24e4d40949"
+        },
+        "main_zero": {
+          "valid7_global_loss": 0.3700463263062675,
+          "native_valid7_loss": 0.37004632224787526,
+          "raw32_unmasked_loss": 0.49243589459296794,
+          "valid7_unmasked_loss": 0.3296273700504019,
+          "unused25_unmasked_loss": 0.5380222814648864,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.5247749700539628,
+            0.2170996965623524,
+            0.23694902481238997,
+            0.5776826504222856,
+            0.503018067438383,
+            0.5139975349163943,
+            0.016802339938104566
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_main_zero.npy",
+          "raw_loss_array_sha256": "15e189589bde1826e2841568213a29755b2748a577c7152f3e042f615535ec29"
+        },
+        "wrist_zero": {
+          "valid7_global_loss": 0.22141559964676583,
+          "native_valid7_loss": 0.22141559733383692,
+          "raw32_unmasked_loss": 0.4626211996502227,
+          "valid7_unmasked_loss": 0.20071293992757913,
+          "unused25_unmasked_loss": 0.5359555123725629,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.399811594917829,
+            0.13140520607480743,
+            0.1517662714017657,
+            0.25769804201176594,
+            0.4160815972683659,
+            0.16417512255181532,
+            0.028971363301011546
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_wrist_zero.npy",
+          "raw_loss_array_sha256": "e58d1ad3b35957b11ba8e97d614904a066489bc152f17c8587b9f25f41b04f6c"
+        }
+      }
+    },
+    "candidate2500": {
+      "adapter_load": {
+        "adapter_name": "default",
+        "tensors_verified": 234,
+        "max_error": 0.0
+      },
+      "scenes": {
+        "clean_inputs": {
+          "valid7_global_loss": 0.18745981269105033,
+          "native_valid7_loss": 0.18745981601636802,
+          "raw32_unmasked_loss": 0.4502557272969482,
+          "valid7_unmasked_loss": 0.1695059044544142,
+          "unused25_unmasked_loss": 0.5288656776928577,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.30900757219626657,
+            0.14458609777849138,
+            0.1553775195778198,
+            0.2623486244379792,
+            0.29294209245508956,
+            0.13712537192477905,
+            0.010831410466926851
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\candidate2500_clean_inputs.npy",
+          "raw_loss_array_sha256": "d75ed72e93c8af8131a6e037e5a3321d6a704626f4c649593b9a0a3fa34f9ca5"
+        },
+        "main_zero": {
+          "valid7_global_loss": 0.380103558388972,
+          "native_valid7_loss": 0.3801035600811688,
+          "raw32_unmasked_loss": 0.494251958346422,
+          "valid7_unmasked_loss": 0.33917097469863305,
+          "unused25_unmasked_loss": 0.537674633767803,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.5308324865189024,
+            0.23109879565369615,
+            0.2433835350069643,
+            0.5882867291047795,
+            0.5160099509091651,
+            0.534072187405997,
+            0.017041224123299323
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\candidate2500_main_zero.npy",
+          "raw_loss_array_sha256": "197e2cc55f9efadebc3f31009be8b7b1c90ca2a62b790288f18a8a7aabc4d1ae"
+        },
+        "wrist_zero": {
+          "valid7_global_loss": 0.21946573358966823,
+          "native_valid7_loss": 0.21946572901597663,
+          "raw32_unmasked_loss": 0.4617772235171735,
+          "valid7_unmasked_loss": 0.19890564230812338,
+          "unused25_unmasked_loss": 0.5353812662557076,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.398609715203408,
+            0.13073025598521157,
+            0.148424791883672,
+            0.2568053145069667,
+            0.4119234056142072,
+            0.16089785918942748,
+            0.02886879274478476
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\candidate2500_wrist_zero.npy",
+          "raw_loss_array_sha256": "83525cd55050ef51bfc9fb49318a30cfc2082a1fcd7d8e981ed06252a88d9721"
+        }
+      }
+    },
+    "source2300_repeat": {
+      "adapter_load": {
+        "adapter_name": "default",
+        "tensors_verified": 234,
+        "max_error": 0.0
+      },
+      "scenes": {
+        "clean_inputs": {
+          "valid7_global_loss": 0.18682829880244928,
+          "native_valid7_loss": 0.1868283011352838,
+          "raw32_unmasked_loss": 0.45041271278248923,
+          "valid7_unmasked_loss": 0.16904488982614144,
+          "unused25_unmasked_loss": 0.5291957032102667,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.30520304029581513,
+            0.14734766463554289,
+            0.15142302488991627,
+            0.2574217553383787,
+            0.2943770751902667,
+            0.1414716223923428,
+            0.010553908874882511
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_repeat_clean_inputs.npy",
+          "raw_loss_array_sha256": "32a4ba676edebeb056576bad7d6ae5904791ed4982c70521ff930a24e4d40949"
+        },
+        "main_zero": {
+          "valid7_global_loss": 0.3700463263062675,
+          "native_valid7_loss": 0.37004632224787526,
+          "raw32_unmasked_loss": 0.49243589459296794,
+          "valid7_unmasked_loss": 0.3296273700504019,
+          "unused25_unmasked_loss": 0.5380222814648864,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.5247749700539628,
+            0.2170996965623524,
+            0.23694902481238997,
+            0.5776826504222856,
+            0.503018067438383,
+            0.5139975349163943,
+            0.016802339938104566
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_repeat_main_zero.npy",
+          "raw_loss_array_sha256": "15e189589bde1826e2841568213a29755b2748a577c7152f3e042f615535ec29"
+        },
+        "wrist_zero": {
+          "valid7_global_loss": 0.22141559964676583,
+          "native_valid7_loss": 0.22141559733383692,
+          "raw32_unmasked_loss": 0.4626211996502227,
+          "valid7_unmasked_loss": 0.20071293992757913,
+          "unused25_unmasked_loss": 0.5359555123725629,
+          "valid_time_slots": 67,
+          "padding_time_slots": 13,
+          "per_valid_dimension_loss": [
+            0.399811594917829,
+            0.13140520607480743,
+            0.1517662714017657,
+            0.25769804201176594,
+            0.4160815972683659,
+            0.16417512255181532,
+            0.028971363301011546
+          ],
+          "raw_loss_array": "D:\\project\\DCU\\outputs\\hourly_dual_20261026\\dual_resume_20261027_1300\\followup_20261027_151843_7c4bc7_recovery3\\fixed_batch_arrays_v2\\source2300_repeat_wrist_zero.npy",
+          "raw_loss_array_sha256": "e58d1ad3b35957b11ba8e97d614904a066489bc152f17c8587b9f25f41b04f6c"
+        }
+      }
+    }
+  },
+  "started_at": "2026-10-27T07:28:25.078684+00:00",
+  "source_repeat_max_abs_raw_loss": {
+    "clean_inputs": 0.0,
+    "main_zero": 0.0,
+    "wrist_zero": 0.0
+  },
+  "finished_at": "2026-10-27T07:28:35.869234+00:00",
+  "sources_unchanged": true,
+  "closed_loop_episodes": 0
+}

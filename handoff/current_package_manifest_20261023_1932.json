@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-10-23T19:32:46.930945+08:00",
+  "documents_only": true,
+  "files_sha256": {
+    "handoff/DCU_CONTAINER_MANUAL.md": "9104dedc19f864c42a8e9e7eb42fcc9c33d6677d752ceebf963268ac64c18f9b",
+    "handoff/LOCAL_OPTIMIZATION_RUNBOOK.md": "f34620752da45d72b8c347f198a527e67ea60c71525ecc59a0afef332d78c151",
+    "handoff/CURRENT_STATUS_20261023.md": "83505a6b9477df7ac3bd3eea2160659ce5101ad0190fdeace41a92005b226cc5",
+    "handoff/NEXT_AGENT_TASKS.md": "d53c0a3e6387fe65bd4fa6e6f182e00730408c3a97b238e5c4837d6976c8d342",
+    "handoff/FORWARD_TO_AGENT.md": "cca6b07a20c1ec23815e6bda65a11c5a4120d718073a4a8461024fb06f6e5395",
+    "outputs/fault_comparison_20261023.md": "2f502207307e3e2a0e41bdf6bad3dbf6ec7a37c9c5fa7f59bd92a5bac1c90edb",
+    "outputs/optimization_progress_20261023.md": "51c84dd734610f97b9d61c4836c421db9a50fb9ffa6e7b36e71db7de31c9e4bf",
+    "handoff/current_experiment_snapshot_20261023_1932.json": "e646876d13a87773867522d223fbc9216697d66f19106feb7636c08084cdc2f6"
+  }
+}

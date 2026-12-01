@@ -1,0 +1,30 @@
+{
+  "source_checkpoint": "D:\\project\\DCU\\exports\\clean80_20261022",
+  "base_path_relative_to_project_root": "models/smolvla_base",
+  "base_model_sha256": {
+    "model.safetensors": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "490ab239d96e263687c0b2e386a0afbc235a2eceb9857c36ed32f2f162a3e7c8",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "490ab239d96e263687c0b2e386a0afbc235a2eceb9857c36ed32f2f162a3e7c8"
+  },
+  "adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+  "source_adapter_sha256": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+  "copied_runtime_file_sha256": {
+    "adapter_config.json": "9252bf56c71ffa57bf3b609d74595b68c79752c540b7d2f4ac7043613534278a",
+    "adapter_model.safetensors": "e18f396659329908e9b82aae3269ce9eec3d1d3fd92e55875ac62d2b9d36d227",
+    "config.json": "f05f551629438875a17f99b744f5088288320f07fd8ab490fc6adb2c2b3d9a80",
+    "load_audit.json": "c3f149476a3e721eebf10e2e993124baeacdfda42ff3130dbd7f3438badc1bbe",
+    "local_validation.json": "6366c249d057079d428e4ddaefafa22bf28a75a644301cb6364162caa2a10373",
+    "migration_manifest.json": "99e9dc3aa6180caced4c156e34f7eb4d01b334ce44c918325f1c1397581362c1",
+    "policy_postprocessor.json": "68d350fd71551e0760d07142f4c02bed7c80a1d7eae808f9276bc81b4ef76dd4",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "policy_preprocessor.json": "c175c0f48705b8d7ff9fed42024eebc185fd52a28a9727e19b70a5d0648efe22",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "a002c0df7f79c5b169c5a899ad151d4ea1bed246c7d82bd93ed1556558d517a9",
+    "source_clean20_result.json": "5c88948b5c486f136dd99b78d49bfc224cadb93a45d68ef339d21795a2a250a3"
+  },
+  "target_hardware_tested": false,
+  "inference_overrides": {
+    "num_steps": 10,
+    "n_action_steps": 10
+  },
+  "note": "Run from project root; transfer base model, tokenizer/VLM HF cache and compatible code/runtime too."
+}
